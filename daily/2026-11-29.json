@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-29",
+  "publishAt": "2026-11-29T00:10:00+08:00",
+  "day": 182,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-11-29 · 今日词包 Day 182",
+    "words": [
+      {
+        "w": "abundant",
+        "ph": "/əˈbʌndənt/",
+        "pos": "adj.",
+        "cn": "丰富的；充裕的",
+        "ex": "The region has abundant natural resources."
+      },
+      {
+        "w": "publish",
+        "ph": "/ˈpʌblɪʃ/",
+        "pos": "v.",
+        "cn": "出版；公布",
+        "ex": "He published a novel last year."
+      },
+      {
+        "w": "harm",
+        "ph": "/hɑːm/",
+        "pos": "n./v.",
+        "cn": "伤害；损害",
+        "ex": "Smoking harms your health."
+      },
+      {
+        "w": "achieve",
+        "ph": "/əˈtʃiːv/",
+        "pos": "v.",
+        "cn": "达到；实现",
+        "ex": "Hard work helps you achieve your goals."
+      },
+      {
+        "w": "relief",
+        "ph": "/rɪˈliːf/",
+        "pos": "n.",
+        "cn": "缓解；宽慰",
+        "ex": "The medicine brought relief."
+      },
+      {
+        "w": "tropical",
+        "ph": "/ˈtrɒpɪkl/",
+        "pos": "adj.",
+        "cn": "热带的",
+        "ex": "The climate is tropical."
+      }
+    ],
+    "quiz": {
+      "q": "The government has taken measures to ______ the spread of the disease.",
+      "o": [
+        "prevent",
+        "pretend",
+        "present",
+        "preserve"
+      ],
+      "a": 0,
+      "why": "prevent the spread 阻止扩散；preserve 保存。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "应试",
+      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+    },
+    "listening": {
+      "title": "短对话 6 · 预约",
+      "q": "When can the student talk with the professor?",
+      "o": [
+        "On Monday morning",
+        "On Friday afternoon",
+        "On Saturday",
+        "This evening"
+      ],
+      "a": 1,
+      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
+    },
+    "sentence": {
+      "en": "The region has abundant natural resources.",
+      "word": "abundant",
+      "cn": "丰富的；充裕的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

@@ -1,86 +1,86 @@
 {
-  "date": "2026-11-28",
-  "publishAt": "2026-11-28T00:10:00+08:00",
-  "day": 181,
+  "date": "2026-11-29",
+  "publishAt": "2026-11-29T00:10:00+08:00",
+  "day": 182,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-11-28 · 今日词包 Day 181",
+    "headline": "2026-11-29 · 今日词包 Day 182",
     "words": [
       {
-        "w": "recruit",
-        "ph": "/rɪˈkruːt/",
-        "pos": "v./n.",
-        "cn": "招募；新兵",
-        "ex": "The army recruited 100 men."
-      },
-      {
-        "w": "brilliant",
-        "ph": "/ˈbrɪljənt/",
+        "w": "abundant",
+        "ph": "/əˈbʌndənt/",
         "pos": "adj.",
-        "cn": "杰出的；明亮的",
-        "ex": "She gave a brilliant answer."
+        "cn": "丰富的；充裕的",
+        "ex": "The region has abundant natural resources."
       },
       {
-        "w": "indispensable",
-        "ph": "/ˌɪndɪˈspensəbl/",
-        "pos": "adj.",
-        "cn": "必不可少的",
-        "ex": "Air is indispensable to life."
-      },
-      {
-        "w": "assure",
-        "ph": "/əˈʃʊə/",
+        "w": "publish",
+        "ph": "/ˈpʌblɪʃ/",
         "pos": "v.",
-        "cn": "保证；使确信",
-        "ex": "He assured me of his support."
+        "cn": "出版；公布",
+        "ex": "He published a novel last year."
       },
       {
-        "w": "series",
-        "ph": "/ˈsɪəriːz/",
+        "w": "harm",
+        "ph": "/hɑːm/",
+        "pos": "n./v.",
+        "cn": "伤害；损害",
+        "ex": "Smoking harms your health."
+      },
+      {
+        "w": "achieve",
+        "ph": "/əˈtʃiːv/",
+        "pos": "v.",
+        "cn": "达到；实现",
+        "ex": "Hard work helps you achieve your goals."
+      },
+      {
+        "w": "relief",
+        "ph": "/rɪˈliːf/",
         "pos": "n.",
-        "cn": "系列；丛书",
-        "ex": "She wrote a series of books."
+        "cn": "缓解；宽慰",
+        "ex": "The medicine brought relief."
       },
       {
-        "w": "significant",
-        "ph": "/sɪɡˈnɪfɪkənt/",
+        "w": "tropical",
+        "ph": "/ˈtrɒpɪkl/",
         "pos": "adj.",
-        "cn": "重要的；显著的",
-        "ex": "There was a significant change."
+        "cn": "热带的",
+        "ex": "The climate is tropical."
       }
     ],
     "quiz": {
-      "q": "The little boy showed great ______ in music and could play the piano at four.",
+      "q": "The government has taken measures to ______ the spread of the disease.",
       "o": [
-        "interest",
-        "interesting",
-        "interested",
-        "interests"
+        "prevent",
+        "pretend",
+        "present",
+        "preserve"
       ],
       "a": 0,
-      "why": "show interest in… 对……表现出兴趣。interest 为名词。",
-      "level": "CET-4"
+      "why": "prevent the spread 阻止扩散；preserve 保存。",
+      "level": "CET-6"
     },
     "tip": {
-      "tag": "技巧",
-      "text": "背词不孤立：把单词放进例句和搭配里记（如 take measures to do 采取措施）。"
+      "tag": "应试",
+      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
     },
     "listening": {
-      "title": "短对话 5 · 天气",
-      "q": "What will the weather be like tomorrow?",
+      "title": "短对话 6 · 预约",
+      "q": "When can the student talk with the professor?",
       "o": [
-        "Sunny",
-        "Rainy",
-        "Cloudy",
-        "Snowy"
+        "On Monday morning",
+        "On Friday afternoon",
+        "On Saturday",
+        "This evening"
       ],
       "a": 1,
-      "script": "The weather report says it will rain tomorrow. Then we have to cancel the picnic."
+      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
     },
     "sentence": {
-      "en": "There was a significant change.",
-      "word": "significant",
-      "cn": "重要的；显著的"
+      "en": "The region has abundant natural resources.",
+      "word": "abundant",
+      "cn": "丰富的；充裕的"
     }
   },
   "meta": {

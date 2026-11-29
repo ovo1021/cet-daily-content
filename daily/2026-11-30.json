@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-30",
+  "publishAt": "2026-11-30T00:10:00+08:00",
+  "day": 183,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-11-30 · 今日词包 Day 183",
+    "words": [
+      {
+        "w": "mark",
+        "ph": "/mɑːk/",
+        "pos": "n./v.",
+        "cn": "标记；打分；标志",
+        "ex": "Please mark the correct answer."
+      },
+      {
+        "w": "awful",
+        "ph": "/ˈɔːfl/",
+        "pos": "adj.",
+        "cn": "糟糕的；可怕的",
+        "ex": "The weather was awful last week."
+      },
+      {
+        "w": "blast",
+        "ph": "/blɑːst/",
+        "pos": "n./v.",
+        "cn": "爆炸；一阵",
+        "ex": "A blast of wind blew the door open."
+      },
+      {
+        "w": "curriculum",
+        "ph": "/kəˈrɪkjələm/",
+        "pos": "n.",
+        "cn": "课程；大纲",
+        "ex": "The school revised its curriculum."
+      },
+      {
+        "w": "intricate",
+        "ph": "/ˈɪntrɪkət/",
+        "pos": "adj.",
+        "cn": "错综复杂的",
+        "ex": "The plot is intricate but clear."
+      },
+      {
+        "w": "cattle",
+        "ph": "/ˈkætl/",
+        "pos": "n.",
+        "cn": "牛；家畜",
+        "ex": "The farmer raises cattle on the farm."
+      }
+    ],
+    "quiz": {
+      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "o": [
+        "held",
+        "took",
+        "made",
+        "had"
+      ],
+      "a": 0,
+      "why": "hold a meeting 举行会议，过去式为 held。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+    },
+    "listening": {
+      "title": "长对话 8 · 网购",
+      "q": "Why is the woman unhappy?",
+      "o": [
+        "The price went up",
+        "The product is late",
+        "The color is wrong",
+        "The size is small"
+      ],
+      "a": 2,
+      "script": "I ordered a blue dress online, but they sent a red one. That is annoying. You should ask for a return."
+    },
+    "sentence": {
+      "en": "The farmer raises cattle on the farm.",
+      "word": "cattle",
+      "cn": "牛；家畜"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

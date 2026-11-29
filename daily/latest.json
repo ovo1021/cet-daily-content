@@ -1,86 +1,86 @@
 {
-  "date": "2026-11-29",
-  "publishAt": "2026-11-29T00:10:00+08:00",
-  "day": 182,
+  "date": "2026-11-30",
+  "publishAt": "2026-11-30T00:10:00+08:00",
+  "day": 183,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-11-29 · 今日词包 Day 182",
+    "headline": "2026-11-30 · 今日词包 Day 183",
     "words": [
       {
-        "w": "abundant",
-        "ph": "/əˈbʌndənt/",
-        "pos": "adj.",
-        "cn": "丰富的；充裕的",
-        "ex": "The region has abundant natural resources."
-      },
-      {
-        "w": "publish",
-        "ph": "/ˈpʌblɪʃ/",
-        "pos": "v.",
-        "cn": "出版；公布",
-        "ex": "He published a novel last year."
-      },
-      {
-        "w": "harm",
-        "ph": "/hɑːm/",
+        "w": "mark",
+        "ph": "/mɑːk/",
         "pos": "n./v.",
-        "cn": "伤害；损害",
-        "ex": "Smoking harms your health."
+        "cn": "标记；打分；标志",
+        "ex": "Please mark the correct answer."
       },
       {
-        "w": "achieve",
-        "ph": "/əˈtʃiːv/",
-        "pos": "v.",
-        "cn": "达到；实现",
-        "ex": "Hard work helps you achieve your goals."
-      },
-      {
-        "w": "relief",
-        "ph": "/rɪˈliːf/",
-        "pos": "n.",
-        "cn": "缓解；宽慰",
-        "ex": "The medicine brought relief."
-      },
-      {
-        "w": "tropical",
-        "ph": "/ˈtrɒpɪkl/",
+        "w": "awful",
+        "ph": "/ˈɔːfl/",
         "pos": "adj.",
-        "cn": "热带的",
-        "ex": "The climate is tropical."
+        "cn": "糟糕的；可怕的",
+        "ex": "The weather was awful last week."
+      },
+      {
+        "w": "blast",
+        "ph": "/blɑːst/",
+        "pos": "n./v.",
+        "cn": "爆炸；一阵",
+        "ex": "A blast of wind blew the door open."
+      },
+      {
+        "w": "curriculum",
+        "ph": "/kəˈrɪkjələm/",
+        "pos": "n.",
+        "cn": "课程；大纲",
+        "ex": "The school revised its curriculum."
+      },
+      {
+        "w": "intricate",
+        "ph": "/ˈɪntrɪkət/",
+        "pos": "adj.",
+        "cn": "错综复杂的",
+        "ex": "The plot is intricate but clear."
+      },
+      {
+        "w": "cattle",
+        "ph": "/ˈkætl/",
+        "pos": "n.",
+        "cn": "牛；家畜",
+        "ex": "The farmer raises cattle on the farm."
       }
     ],
     "quiz": {
-      "q": "The government has taken measures to ______ the spread of the disease.",
+      "q": "They ______ a class meeting to discuss the plan last Friday.",
       "o": [
-        "prevent",
-        "pretend",
-        "present",
-        "preserve"
+        "held",
+        "took",
+        "made",
+        "had"
       ],
       "a": 0,
-      "why": "prevent the spread 阻止扩散；preserve 保存。",
-      "level": "CET-6"
+      "why": "hold a meeting 举行会议，过去式为 held。",
+      "level": "CET-4"
     },
     "tip": {
-      "tag": "应试",
-      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+      "tag": "语法",
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
     },
     "listening": {
-      "title": "短对话 6 · 预约",
-      "q": "When can the student talk with the professor?",
+      "title": "长对话 8 · 网购",
+      "q": "Why is the woman unhappy?",
       "o": [
-        "On Monday morning",
-        "On Friday afternoon",
-        "On Saturday",
-        "This evening"
+        "The price went up",
+        "The product is late",
+        "The color is wrong",
+        "The size is small"
       ],
-      "a": 1,
-      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
+      "a": 2,
+      "script": "I ordered a blue dress online, but they sent a red one. That is annoying. You should ask for a return."
     },
     "sentence": {
-      "en": "The region has abundant natural resources.",
-      "word": "abundant",
-      "cn": "丰富的；充裕的"
+      "en": "The farmer raises cattle on the farm.",
+      "word": "cattle",
+      "cn": "牛；家畜"
     }
   },
   "meta": {

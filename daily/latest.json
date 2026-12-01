@@ -1,86 +1,86 @@
 {
-  "date": "2026-11-30",
-  "publishAt": "2026-11-30T00:10:00+08:00",
-  "day": 183,
+  "date": "2026-12-01",
+  "publishAt": "2026-12-01T00:10:00+08:00",
+  "day": 184,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-11-30 · 今日词包 Day 183",
+    "headline": "2026-12-01 · 今日词包 Day 184",
     "words": [
       {
-        "w": "mark",
-        "ph": "/mɑːk/",
+        "w": "switch",
+        "ph": "/swɪtʃ/",
         "pos": "n./v.",
-        "cn": "标记；打分；标志",
-        "ex": "Please mark the correct answer."
+        "cn": "开关；转换",
+        "ex": "Switch off the light, please."
       },
       {
-        "w": "awful",
-        "ph": "/ˈɔːfl/",
-        "pos": "adj.",
-        "cn": "糟糕的；可怕的",
-        "ex": "The weather was awful last week."
-      },
-      {
-        "w": "blast",
-        "ph": "/blɑːst/",
-        "pos": "n./v.",
-        "cn": "爆炸；一阵",
-        "ex": "A blast of wind blew the door open."
-      },
-      {
-        "w": "curriculum",
-        "ph": "/kəˈrɪkjələm/",
+        "w": "error",
+        "ph": "/ˈerə/",
         "pos": "n.",
-        "cn": "课程；大纲",
-        "ex": "The school revised its curriculum."
+        "cn": "错误；差错",
+        "ex": "There is an error in your calculation."
       },
       {
-        "w": "intricate",
-        "ph": "/ˈɪntrɪkət/",
-        "pos": "adj.",
-        "cn": "错综复杂的",
-        "ex": "The plot is intricate but clear."
-      },
-      {
-        "w": "cattle",
-        "ph": "/ˈkætl/",
+        "w": "traffic",
+        "ph": "/ˈtræfɪk/",
         "pos": "n.",
-        "cn": "牛；家畜",
-        "ex": "The farmer raises cattle on the farm."
+        "cn": "交通；流量",
+        "ex": "The traffic was heavy."
+      },
+      {
+        "w": "angry",
+        "ph": "/ˈæŋɡri/",
+        "pos": "adj.",
+        "cn": "生气的；愤怒的",
+        "ex": "He was angry at the delay."
+      },
+      {
+        "w": "fraud",
+        "ph": "/frɔːd/",
+        "pos": "n.",
+        "cn": "欺诈；骗子",
+        "ex": "He was charged with fraud."
+      },
+      {
+        "w": "statement",
+        "ph": "/ˈsteɪtmənt/",
+        "pos": "n.",
+        "cn": "声明；陈述",
+        "ex": "He issued a public statement."
       }
     ],
     "quiz": {
-      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "q": "Children should be encouraged to think ______ instead of following others blindly.",
       "o": [
-        "held",
-        "took",
-        "made",
-        "had"
+        "independently",
+        "impatiently",
+        "impossibly",
+        "increasingly"
       ],
       "a": 0,
-      "why": "hold a meeting 举行会议，过去式为 held。",
-      "level": "CET-4"
+      "why": "think independently 独立思考。",
+      "level": "CET-6"
     },
     "tip": {
-      "tag": "语法",
-      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+      "tag": "词根",
+      "text": "re- 表“再次/返回”：review 复习、return 返回、recycle 回收、renew 更新。"
     },
     "listening": {
-      "title": "长对话 8 · 网购",
-      "q": "Why is the woman unhappy?",
+      "title": "长对话 11 · 音乐节",
+      "q": "What kind of music will they enjoy?",
       "o": [
-        "The price went up",
-        "The product is late",
-        "The color is wrong",
-        "The size is small"
+        "Classical",
+        "Pop",
+        "Jazz",
+        "Folk"
       ],
       "a": 2,
-      "script": "I ordered a blue dress online, but they sent a red one. That is annoying. You should ask for a return."
+      "script": "There is a music festival in the park on Sunday. What style is it? Mostly jazz. Let us go and relax."
     },
     "sentence": {
-      "en": "The farmer raises cattle on the farm.",
-      "word": "cattle",
-      "cn": "牛；家畜"
+      "en": "There is an error in your calculation.",
+      "word": "error",
+      "cn": "错误；差错"
     }
   },
   "meta": {

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "publishAt": "2026-12-02T00:10:00+08:00",
+  "day": 185,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-02 · 今日词包 Day 185",
+    "words": [
+      {
+        "w": "command",
+        "ph": "/kəˈmɑːnd/",
+        "pos": "n./v.",
+        "cn": "命令；掌握",
+        "ex": "He has a good command of English."
+      },
+      {
+        "w": "standard",
+        "ph": "/ˈstændəd/",
+        "pos": "n./adj.",
+        "cn": "标准；标准的",
+        "ex": "The product meets the standard."
+      },
+      {
+        "w": "optimistic",
+        "ph": "/ˌɒptɪˈmɪstɪk/",
+        "pos": "adj.",
+        "cn": "乐观的",
+        "ex": "She is optimistic about the future."
+      },
+      {
+        "w": "automatic",
+        "ph": "/ˌɔːtəˈmætɪk/",
+        "pos": "adj.",
+        "cn": "自动的",
+        "ex": "The door is automatic and opens by itself."
+      },
+      {
+        "w": "behavior",
+        "ph": "/bɪˈheɪvjə/",
+        "pos": "n.",
+        "cn": "行为；举止",
+        "ex": "His behavior surprised his parents."
+      },
+      {
+        "w": "medal",
+        "ph": "/ˈmedl/",
+        "pos": "n.",
+        "cn": "奖章；勋章",
+        "ex": "She won a gold medal."
+      }
+    ],
+    "quiz": {
+      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "o": [
+        "held",
+        "took",
+        "made",
+        "had"
+      ],
+      "a": 0,
+      "why": "hold a meeting 举行会议，过去式为 held。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+    },
+    "listening": {
+      "title": "长对话 12 · 搬家",
+      "q": "When will the man move?",
+      "o": [
+        "This weekend",
+        "Next week",
+        "Next month",
+        "Next year"
+      ],
+      "a": 1,
+      "script": "Are you still living downtown? No, I found a new flat. I will move next week, closer to my office."
+    },
+    "sentence": {
+      "en": "The door is automatic and opens by itself.",
+      "word": "automatic",
+      "cn": "自动的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

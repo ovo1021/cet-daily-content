@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "publishAt": "2026-12-04T00:10:00+08:00",
+  "day": 187,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-04 · 今日词包 Day 187",
+    "words": [
+      {
+        "w": "stock",
+        "ph": "/stɒk/",
+        "pos": "n./v.",
+        "cn": "库存；股票；储备",
+        "ex": "The shop is out of stock."
+      },
+      {
+        "w": "peak",
+        "ph": "/piːk/",
+        "pos": "n./adj.",
+        "cn": "山顶；最高的",
+        "ex": "Sales reached a peak in December."
+      },
+      {
+        "w": "lessen",
+        "ph": "/ˈlesn/",
+        "pos": "v.",
+        "cn": "减少；减轻",
+        "ex": "The medicine lessened the pain."
+      },
+      {
+        "w": "severe",
+        "ph": "/sɪˈvɪə/",
+        "pos": "adj.",
+        "cn": "严重的；严厉的",
+        "ex": "He had a severe cold."
+      },
+      {
+        "w": "invade",
+        "ph": "/ɪnˈveɪd/",
+        "pos": "v.",
+        "cn": "入侵；涌入",
+        "ex": "The army invaded the country."
+      },
+      {
+        "w": "accelerate",
+        "ph": "/əkˈseləreɪt/",
+        "pos": "v.",
+        "cn": "加速；加快",
+        "ex": "The car accelerated on the highway."
+      }
+    ],
+    "quiz": {
+      "q": "If you do not know a word, you can ______ it in a dictionary.",
+      "o": [
+        "look up",
+        "look after",
+        "look for",
+        "look out"
+      ],
+      "a": 0,
+      "why": "look up a word in a dictionary 在词典中查词。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
+    },
+    "listening": {
+      "title": "长对话 14 · 读书会",
+      "q": "What book are they reading?",
+      "o": [
+        "A novel",
+        "A science book",
+        "A history book",
+        "A travel guide"
+      ],
+      "a": 1,
+      "script": "Our reading club meets on Friday. This month we read a science book about the ocean. I learned a lot from it."
+    },
+    "sentence": {
+      "en": "The car accelerated on the highway.",
+      "word": "accelerate",
+      "cn": "加速；加快"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

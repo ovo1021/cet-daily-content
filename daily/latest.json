@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-02",
-  "publishAt": "2026-12-02T00:10:00+08:00",
-  "day": 185,
+  "date": "2026-12-04",
+  "publishAt": "2026-12-04T00:10:00+08:00",
+  "day": 187,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-02 · 今日词包 Day 185",
+    "headline": "2026-12-04 · 今日词包 Day 187",
     "words": [
       {
-        "w": "command",
-        "ph": "/kəˈmɑːnd/",
+        "w": "stock",
+        "ph": "/stɒk/",
         "pos": "n./v.",
-        "cn": "命令；掌握",
-        "ex": "He has a good command of English."
+        "cn": "库存；股票；储备",
+        "ex": "The shop is out of stock."
       },
       {
-        "w": "standard",
-        "ph": "/ˈstændəd/",
+        "w": "peak",
+        "ph": "/piːk/",
         "pos": "n./adj.",
-        "cn": "标准；标准的",
-        "ex": "The product meets the standard."
+        "cn": "山顶；最高的",
+        "ex": "Sales reached a peak in December."
       },
       {
-        "w": "optimistic",
-        "ph": "/ˌɒptɪˈmɪstɪk/",
+        "w": "lessen",
+        "ph": "/ˈlesn/",
+        "pos": "v.",
+        "cn": "减少；减轻",
+        "ex": "The medicine lessened the pain."
+      },
+      {
+        "w": "severe",
+        "ph": "/sɪˈvɪə/",
         "pos": "adj.",
-        "cn": "乐观的",
-        "ex": "She is optimistic about the future."
+        "cn": "严重的；严厉的",
+        "ex": "He had a severe cold."
       },
       {
-        "w": "automatic",
-        "ph": "/ˌɔːtəˈmætɪk/",
-        "pos": "adj.",
-        "cn": "自动的",
-        "ex": "The door is automatic and opens by itself."
+        "w": "invade",
+        "ph": "/ɪnˈveɪd/",
+        "pos": "v.",
+        "cn": "入侵；涌入",
+        "ex": "The army invaded the country."
       },
       {
-        "w": "behavior",
-        "ph": "/bɪˈheɪvjə/",
-        "pos": "n.",
-        "cn": "行为；举止",
-        "ex": "His behavior surprised his parents."
-      },
-      {
-        "w": "medal",
-        "ph": "/ˈmedl/",
-        "pos": "n.",
-        "cn": "奖章；勋章",
-        "ex": "She won a gold medal."
+        "w": "accelerate",
+        "ph": "/əkˈseləreɪt/",
+        "pos": "v.",
+        "cn": "加速；加快",
+        "ex": "The car accelerated on the highway."
       }
     ],
     "quiz": {
-      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "q": "If you do not know a word, you can ______ it in a dictionary.",
       "o": [
-        "held",
-        "took",
-        "made",
-        "had"
+        "look up",
+        "look after",
+        "look for",
+        "look out"
       ],
       "a": 0,
-      "why": "hold a meeting 举行会议，过去式为 held。",
+      "why": "look up a word in a dictionary 在词典中查词。",
       "level": "CET-4"
     },
     "tip": {
       "tag": "语法",
-      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
     },
     "listening": {
-      "title": "长对话 12 · 搬家",
-      "q": "When will the man move?",
+      "title": "长对话 14 · 读书会",
+      "q": "What book are they reading?",
       "o": [
-        "This weekend",
-        "Next week",
-        "Next month",
-        "Next year"
+        "A novel",
+        "A science book",
+        "A history book",
+        "A travel guide"
       ],
       "a": 1,
-      "script": "Are you still living downtown? No, I found a new flat. I will move next week, closer to my office."
+      "script": "Our reading club meets on Friday. This month we read a science book about the ocean. I learned a lot from it."
     },
     "sentence": {
-      "en": "The door is automatic and opens by itself.",
-      "word": "automatic",
-      "cn": "自动的"
+      "en": "The car accelerated on the highway.",
+      "word": "accelerate",
+      "cn": "加速；加快"
     }
   },
   "meta": {

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-05",
+  "publishAt": "2026-12-05T00:10:00+08:00",
+  "day": 188,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-05 · 今日词包 Day 188",
+    "words": [
+      {
+        "w": "gang",
+        "ph": "/ɡæŋ/",
+        "pos": "n.",
+        "cn": "一帮；一伙",
+        "ex": "A gang of workers repaired the road."
+      },
+      {
+        "w": "quarter",
+        "ph": "/ˈkwɔːtə/",
+        "pos": "n.",
+        "cn": "四分之一；季度",
+        "ex": "A quarter of the class passed."
+      },
+      {
+        "w": "example",
+        "ph": "/ɪɡˈzɑːmpl/",
+        "pos": "n.",
+        "cn": "例子；榜样",
+        "ex": "Let me give you an example."
+      },
+      {
+        "w": "torch",
+        "ph": "/tɔːtʃ/",
+        "pos": "n.",
+        "cn": "火炬；手电筒",
+        "ex": "He lit a torch."
+      },
+      {
+        "w": "tragedy",
+        "ph": "/ˈtrædʒədi/",
+        "pos": "n.",
+        "cn": "悲剧；惨案",
+        "ex": "The accident was a tragedy."
+      },
+      {
+        "w": "compensate",
+        "ph": "/ˈkɒmpenseɪt/",
+        "pos": "v.",
+        "cn": "补偿；弥补",
+        "ex": "Nothing can compensate for lost time."
+      }
+    ],
+    "quiz": {
+      "q": "The two countries agreed to ______ a new trade agreement.",
+      "o": [
+        "sign",
+        "sing",
+        "sink",
+        "sight"
+      ],
+      "a": 0,
+      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "写作",
+      "text": "作文开头万能句：With the rapid development of society, more and more people pay attention to …"
+    },
+    "listening": {
+      "title": "长对话 15 · 运动受伤",
+      "q": "What happened to the man?",
+      "o": [
+        "He broke his arm",
+        "He hurt his knee",
+        "He had a cold",
+        "He cut his hand"
+      ],
+      "a": 1,
+      "script": "You did not play basketball today. I hurt my knee during the last match. The doctor said I need rest for two weeks."
+    },
+    "sentence": {
+      "en": "Nothing can compensate for lost time.",
+      "word": "compensate",
+      "cn": "补偿；弥补"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

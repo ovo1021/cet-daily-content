@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "publishAt": "2026-12-06T00:10:00+08:00",
+  "day": 189,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-06 · 今日词包 Day 189",
+    "words": [
+      {
+        "w": "introduce",
+        "ph": "/ˌɪntrəˈdjuːs/",
+        "pos": "v.",
+        "cn": "介绍；引进",
+        "ex": "Let me introduce my friend."
+      },
+      {
+        "w": "limb",
+        "ph": "/lɪm/",
+        "pos": "n.",
+        "cn": "肢；树枝",
+        "ex": "He broke a limb in the fall."
+      },
+      {
+        "w": "recruit",
+        "ph": "/rɪˈkruːt/",
+        "pos": "v./n.",
+        "cn": "招募；新兵",
+        "ex": "The army recruited 100 men."
+      },
+      {
+        "w": "violate",
+        "ph": "/ˈvaɪəleɪt/",
+        "pos": "v.",
+        "cn": "违反；侵犯",
+        "ex": "He violated the agreement."
+      },
+      {
+        "w": "error",
+        "ph": "/ˈerə/",
+        "pos": "n.",
+        "cn": "错误；差错",
+        "ex": "There is an error in your calculation."
+      },
+      {
+        "w": "recommend",
+        "ph": "/ˌrekəˈmend/",
+        "pos": "v.",
+        "cn": "推荐；建议",
+        "ex": "I recommend this book."
+      }
+    ],
+    "quiz": {
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
+      "o": [
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
+      ],
+      "a": 0,
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "写作",
+      "text": "表达观点：As far as I am concerned / From my perspective, … 比 I think 更出彩。"
+    },
+    "listening": {
+      "title": "长对话 16 · 报班",
+      "q": "Why does the woman take the course?",
+      "o": [
+        "To find a job",
+        "To pass an exam",
+        "To make friends",
+        "To travel abroad"
+      ],
+      "a": 3,
+      "script": "Why do you take the English course? I plan to travel abroad next year, so I need to speak better."
+    },
+    "sentence": {
+      "en": "There is an error in your calculation.",
+      "word": "error",
+      "cn": "错误；差错"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

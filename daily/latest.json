@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-05",
-  "publishAt": "2026-12-05T00:10:00+08:00",
-  "day": 188,
+  "date": "2026-12-06",
+  "publishAt": "2026-12-06T00:10:00+08:00",
+  "day": 189,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-05 · 今日词包 Day 188",
+    "headline": "2026-12-06 · 今日词包 Day 189",
     "words": [
       {
-        "w": "gang",
-        "ph": "/ɡæŋ/",
-        "pos": "n.",
-        "cn": "一帮；一伙",
-        "ex": "A gang of workers repaired the road."
-      },
-      {
-        "w": "quarter",
-        "ph": "/ˈkwɔːtə/",
-        "pos": "n.",
-        "cn": "四分之一；季度",
-        "ex": "A quarter of the class passed."
-      },
-      {
-        "w": "example",
-        "ph": "/ɪɡˈzɑːmpl/",
-        "pos": "n.",
-        "cn": "例子；榜样",
-        "ex": "Let me give you an example."
-      },
-      {
-        "w": "torch",
-        "ph": "/tɔːtʃ/",
-        "pos": "n.",
-        "cn": "火炬；手电筒",
-        "ex": "He lit a torch."
-      },
-      {
-        "w": "tragedy",
-        "ph": "/ˈtrædʒədi/",
-        "pos": "n.",
-        "cn": "悲剧；惨案",
-        "ex": "The accident was a tragedy."
-      },
-      {
-        "w": "compensate",
-        "ph": "/ˈkɒmpenseɪt/",
+        "w": "introduce",
+        "ph": "/ˌɪntrəˈdjuːs/",
         "pos": "v.",
-        "cn": "补偿；弥补",
-        "ex": "Nothing can compensate for lost time."
+        "cn": "介绍；引进",
+        "ex": "Let me introduce my friend."
+      },
+      {
+        "w": "limb",
+        "ph": "/lɪm/",
+        "pos": "n.",
+        "cn": "肢；树枝",
+        "ex": "He broke a limb in the fall."
+      },
+      {
+        "w": "recruit",
+        "ph": "/rɪˈkruːt/",
+        "pos": "v./n.",
+        "cn": "招募；新兵",
+        "ex": "The army recruited 100 men."
+      },
+      {
+        "w": "violate",
+        "ph": "/ˈvaɪəleɪt/",
+        "pos": "v.",
+        "cn": "违反；侵犯",
+        "ex": "He violated the agreement."
+      },
+      {
+        "w": "error",
+        "ph": "/ˈerə/",
+        "pos": "n.",
+        "cn": "错误；差错",
+        "ex": "There is an error in your calculation."
+      },
+      {
+        "w": "recommend",
+        "ph": "/ˌrekəˈmend/",
+        "pos": "v.",
+        "cn": "推荐；建议",
+        "ex": "I recommend this book."
       }
     ],
     "quiz": {
-      "q": "The two countries agreed to ______ a new trade agreement.",
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
       "o": [
-        "sign",
-        "sing",
-        "sink",
-        "sight"
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
       ],
       "a": 0,
-      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
-      "level": "CET-6"
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
     },
     "tip": {
       "tag": "写作",
-      "text": "作文开头万能句：With the rapid development of society, more and more people pay attention to …"
+      "text": "表达观点：As far as I am concerned / From my perspective, … 比 I think 更出彩。"
     },
     "listening": {
-      "title": "长对话 15 · 运动受伤",
-      "q": "What happened to the man?",
+      "title": "长对话 16 · 报班",
+      "q": "Why does the woman take the course?",
       "o": [
-        "He broke his arm",
-        "He hurt his knee",
-        "He had a cold",
-        "He cut his hand"
+        "To find a job",
+        "To pass an exam",
+        "To make friends",
+        "To travel abroad"
       ],
-      "a": 1,
-      "script": "You did not play basketball today. I hurt my knee during the last match. The doctor said I need rest for two weeks."
+      "a": 3,
+      "script": "Why do you take the English course? I plan to travel abroad next year, so I need to speak better."
     },
     "sentence": {
-      "en": "Nothing can compensate for lost time.",
-      "word": "compensate",
-      "cn": "补偿；弥补"
+      "en": "There is an error in your calculation.",
+      "word": "error",
+      "cn": "错误；差错"
     }
   },
   "meta": {

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "publishAt": "2026-12-07T00:10:00+08:00",
+  "day": 190,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-07 · 今日词包 Day 190",
+    "words": [
+      {
+        "w": "imitate",
+        "ph": "/ˈɪmɪteɪt/",
+        "pos": "v.",
+        "cn": "模仿；仿效",
+        "ex": "Children imitate what they see."
+      },
+      {
+        "w": "precious",
+        "ph": "/ˈpreʃəs/",
+        "pos": "adj.",
+        "cn": "珍贵的；宝贵的",
+        "ex": "Time is precious."
+      },
+      {
+        "w": "painful",
+        "ph": "/ˈpeɪnfl/",
+        "pos": "adj.",
+        "cn": "痛苦的；疼痛的",
+        "ex": "The injury was painful."
+      },
+      {
+        "w": "involve",
+        "ph": "/ɪnˈvɒlv/",
+        "pos": "v.",
+        "cn": "包含；使卷入",
+        "ex": "The job involves travel."
+      },
+      {
+        "w": "avoid",
+        "ph": "/əˈvɔɪd/",
+        "pos": "v.",
+        "cn": "避免；回避",
+        "ex": "You should avoid making the same error."
+      },
+      {
+        "w": "rare",
+        "ph": "/reə/",
+        "pos": "adj.",
+        "cn": "稀有的；罕见的",
+        "ex": "This bird is very rare."
+      }
+    ],
+    "quiz": {
+      "q": "The results of the experiment will be ______ in the next issue of the journal.",
+      "o": [
+        "published",
+        "polished",
+        "punished",
+        "purchased"
+      ],
+      "a": 0,
+      "why": "publish 发表；polish 打磨；punish 惩罚；purchase 购买。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "写作",
+      "text": "让步转折：Although / Even though / Despite the fact that … 让逻辑更严密。"
+    },
+    "listening": {
+      "title": "短文 1 · 气候变化",
+      "q": "What is the main topic of the passage?",
+      "o": [
+        "Rising sea levels",
+        "Recycling at home",
+        "Saving endangered animals",
+        "Building green cities"
+      ],
+      "a": 0,
+      "script": "Many scientists warn that the earth is getting warmer. As ice in the polar areas melts, sea levels rise and some small islands may disappear. To slow this, people should use clean energy and cut carbon emissions."
+    },
+    "sentence": {
+      "en": "You should avoid making the same error.",
+      "word": "avoid",
+      "cn": "避免；回避"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

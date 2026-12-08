@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "publishAt": "2026-12-08T00:10:00+08:00",
+  "day": 191,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-08 · 今日词包 Day 191",
+    "words": [
+      {
+        "w": "agency",
+        "ph": "/ˈeɪdʒənsi/",
+        "pos": "n.",
+        "cn": "代理；机构",
+        "ex": "He works for a travel agency."
+      },
+      {
+        "w": "punish",
+        "ph": "/ˈpʌnɪʃ/",
+        "pos": "v.",
+        "cn": "惩罚；处罚",
+        "ex": "The law punishes crime."
+      },
+      {
+        "w": "celebrate",
+        "ph": "/ˈselɪbreɪt/",
+        "pos": "v.",
+        "cn": "庆祝；颂扬",
+        "ex": "We celebrated her birthday with cake."
+      },
+      {
+        "w": "splendid",
+        "ph": "/ˈsplendɪd/",
+        "pos": "adj.",
+        "cn": "壮丽的；极好的",
+        "ex": "We had a splendid time."
+      },
+      {
+        "w": "unilateral",
+        "ph": "/ˌjuːnɪˈlætrəl/",
+        "pos": "adj.",
+        "cn": "单方面的",
+        "ex": "They took a unilateral step."
+      },
+      {
+        "w": "suicide",
+        "ph": "/ˈsuːɪsaɪd/",
+        "pos": "n.",
+        "cn": "自杀；自取灭亡",
+        "ex": "The novel deals with suicide."
+      }
+    ],
+    "quiz": {
+      "q": "More and more people realize the ______ of protecting the environment.",
+      "o": [
+        "importance",
+        "improvement",
+        "imagination",
+        "invitation"
+      ],
+      "a": 0,
+      "why": "the importance of… 意为“……的重要性”。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "听力",
+      "text": "听力技巧：提前读题划关键词（时间、地点、数字、人物关系），听到同义替换即为答案。"
+    },
+    "listening": {
+      "title": "短文 2 · 人工智能",
+      "q": "What can the new tool help users do?",
+      "o": [
+        "Cook meals",
+        "Translate languages",
+        "Drive a car",
+        "Write music"
+      ],
+      "a": 1,
+      "script": "Artificial intelligence is changing our lives. A new tool can translate between dozens of languages in seconds. It helps travelers talk with local people and helps students read foreign books."
+    },
+    "sentence": {
+      "en": "We celebrated her birthday with cake.",
+      "word": "celebrate",
+      "cn": "庆祝；颂扬"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

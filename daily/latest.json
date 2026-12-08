@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-07",
-  "publishAt": "2026-12-07T00:10:00+08:00",
-  "day": 190,
+  "date": "2026-12-08",
+  "publishAt": "2026-12-08T00:10:00+08:00",
+  "day": 191,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-07 · 今日词包 Day 190",
+    "headline": "2026-12-08 · 今日词包 Day 191",
     "words": [
       {
-        "w": "imitate",
-        "ph": "/ˈɪmɪteɪt/",
+        "w": "agency",
+        "ph": "/ˈeɪdʒənsi/",
+        "pos": "n.",
+        "cn": "代理；机构",
+        "ex": "He works for a travel agency."
+      },
+      {
+        "w": "punish",
+        "ph": "/ˈpʌnɪʃ/",
         "pos": "v.",
-        "cn": "模仿；仿效",
-        "ex": "Children imitate what they see."
+        "cn": "惩罚；处罚",
+        "ex": "The law punishes crime."
       },
       {
-        "w": "precious",
-        "ph": "/ˈpreʃəs/",
-        "pos": "adj.",
-        "cn": "珍贵的；宝贵的",
-        "ex": "Time is precious."
-      },
-      {
-        "w": "painful",
-        "ph": "/ˈpeɪnfl/",
-        "pos": "adj.",
-        "cn": "痛苦的；疼痛的",
-        "ex": "The injury was painful."
-      },
-      {
-        "w": "involve",
-        "ph": "/ɪnˈvɒlv/",
+        "w": "celebrate",
+        "ph": "/ˈselɪbreɪt/",
         "pos": "v.",
-        "cn": "包含；使卷入",
-        "ex": "The job involves travel."
+        "cn": "庆祝；颂扬",
+        "ex": "We celebrated her birthday with cake."
       },
       {
-        "w": "avoid",
-        "ph": "/əˈvɔɪd/",
-        "pos": "v.",
-        "cn": "避免；回避",
-        "ex": "You should avoid making the same error."
-      },
-      {
-        "w": "rare",
-        "ph": "/reə/",
+        "w": "splendid",
+        "ph": "/ˈsplendɪd/",
         "pos": "adj.",
-        "cn": "稀有的；罕见的",
-        "ex": "This bird is very rare."
+        "cn": "壮丽的；极好的",
+        "ex": "We had a splendid time."
+      },
+      {
+        "w": "unilateral",
+        "ph": "/ˌjuːnɪˈlætrəl/",
+        "pos": "adj.",
+        "cn": "单方面的",
+        "ex": "They took a unilateral step."
+      },
+      {
+        "w": "suicide",
+        "ph": "/ˈsuːɪsaɪd/",
+        "pos": "n.",
+        "cn": "自杀；自取灭亡",
+        "ex": "The novel deals with suicide."
       }
     ],
     "quiz": {
-      "q": "The results of the experiment will be ______ in the next issue of the journal.",
+      "q": "More and more people realize the ______ of protecting the environment.",
       "o": [
-        "published",
-        "polished",
-        "punished",
-        "purchased"
+        "importance",
+        "improvement",
+        "imagination",
+        "invitation"
       ],
       "a": 0,
-      "why": "publish 发表；polish 打磨；punish 惩罚；purchase 购买。",
-      "level": "CET-6"
+      "why": "the importance of… 意为“……的重要性”。",
+      "level": "CET-4"
     },
     "tip": {
-      "tag": "写作",
-      "text": "让步转折：Although / Even though / Despite the fact that … 让逻辑更严密。"
+      "tag": "听力",
+      "text": "听力技巧：提前读题划关键词（时间、地点、数字、人物关系），听到同义替换即为答案。"
     },
     "listening": {
-      "title": "短文 1 · 气候变化",
-      "q": "What is the main topic of the passage?",
+      "title": "短文 2 · 人工智能",
+      "q": "What can the new tool help users do?",
       "o": [
-        "Rising sea levels",
-        "Recycling at home",
-        "Saving endangered animals",
-        "Building green cities"
+        "Cook meals",
+        "Translate languages",
+        "Drive a car",
+        "Write music"
       ],
-      "a": 0,
-      "script": "Many scientists warn that the earth is getting warmer. As ice in the polar areas melts, sea levels rise and some small islands may disappear. To slow this, people should use clean energy and cut carbon emissions."
+      "a": 1,
+      "script": "Artificial intelligence is changing our lives. A new tool can translate between dozens of languages in seconds. It helps travelers talk with local people and helps students read foreign books."
     },
     "sentence": {
-      "en": "You should avoid making the same error.",
-      "word": "avoid",
-      "cn": "避免；回避"
+      "en": "We celebrated her birthday with cake.",
+      "word": "celebrate",
+      "cn": "庆祝；颂扬"
     }
   },
   "meta": {

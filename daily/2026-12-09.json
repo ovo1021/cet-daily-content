@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-09",
+  "publishAt": "2026-12-09T00:10:00+08:00",
+  "day": 192,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-09 · 今日词包 Day 192",
+    "words": [
+      {
+        "w": "differ",
+        "ph": "/ˈdɪfə/",
+        "pos": "v.",
+        "cn": "不同；意见不合",
+        "ex": "The two reports differ in method."
+      },
+      {
+        "w": "opportunity",
+        "ph": "/ˌɒpəˈtjuːnəti/",
+        "pos": "n.",
+        "cn": "机会；时机",
+        "ex": "Education gives opportunity."
+      },
+      {
+        "w": "path",
+        "ph": "/pɑːθ/",
+        "pos": "n.",
+        "cn": "小路；途径",
+        "ex": "The path leads to the lake."
+      },
+      {
+        "w": "trend",
+        "ph": "/trend/",
+        "pos": "n.",
+        "cn": "趋势；倾向",
+        "ex": "There is a trend toward remote work."
+      },
+      {
+        "w": "presume",
+        "ph": "/prɪˈzjuːm/",
+        "pos": "v.",
+        "cn": "假定；擅自",
+        "ex": "I presume you are tired."
+      },
+      {
+        "w": "grateful",
+        "ph": "/ˈɡreɪtfl/",
+        "pos": "adj.",
+        "cn": "感激的；感谢的",
+        "ex": "I am grateful for your help."
+      }
+    ],
+    "quiz": {
+      "q": "It is difficult to ______ the exact cause of the accident.",
+      "o": [
+        "determine",
+        "decline",
+        "decorate",
+        "decrease"
+      ],
+      "a": 0,
+      "why": "determine 确定；decline 下降/婉拒；decorate 装饰。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "听力",
+      "text": "听力数字：-teen 与 -ty 重音不同，13/30、15/50 最易听混，注意尾音 n / t。"
+    },
+    "listening": {
+      "title": "短文 3 · 阅读习惯",
+      "q": "What does the speaker suggest students do?",
+      "o": [
+        "Read faster",
+        "Read every day",
+        "Read only textbooks",
+        "Read on screens"
+      ],
+      "a": 1,
+      "script": "Good readers read a little every day. You do not need to finish a thick book at once. Even ten pages a day builds knowledge and improves your writing over time."
+    },
+    "sentence": {
+      "en": "There is a trend toward remote work.",
+      "word": "trend",
+      "cn": "趋势；倾向"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

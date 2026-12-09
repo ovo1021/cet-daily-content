@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-08",
-  "publishAt": "2026-12-08T00:10:00+08:00",
-  "day": 191,
+  "date": "2026-12-09",
+  "publishAt": "2026-12-09T00:10:00+08:00",
+  "day": 192,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-08 · 今日词包 Day 191",
+    "headline": "2026-12-09 · 今日词包 Day 192",
     "words": [
       {
-        "w": "agency",
-        "ph": "/ˈeɪdʒənsi/",
-        "pos": "n.",
-        "cn": "代理；机构",
-        "ex": "He works for a travel agency."
-      },
-      {
-        "w": "punish",
-        "ph": "/ˈpʌnɪʃ/",
+        "w": "differ",
+        "ph": "/ˈdɪfə/",
         "pos": "v.",
-        "cn": "惩罚；处罚",
-        "ex": "The law punishes crime."
+        "cn": "不同；意见不合",
+        "ex": "The two reports differ in method."
       },
       {
-        "w": "celebrate",
-        "ph": "/ˈselɪbreɪt/",
-        "pos": "v.",
-        "cn": "庆祝；颂扬",
-        "ex": "We celebrated her birthday with cake."
-      },
-      {
-        "w": "splendid",
-        "ph": "/ˈsplendɪd/",
-        "pos": "adj.",
-        "cn": "壮丽的；极好的",
-        "ex": "We had a splendid time."
-      },
-      {
-        "w": "unilateral",
-        "ph": "/ˌjuːnɪˈlætrəl/",
-        "pos": "adj.",
-        "cn": "单方面的",
-        "ex": "They took a unilateral step."
-      },
-      {
-        "w": "suicide",
-        "ph": "/ˈsuːɪsaɪd/",
+        "w": "opportunity",
+        "ph": "/ˌɒpəˈtjuːnəti/",
         "pos": "n.",
-        "cn": "自杀；自取灭亡",
-        "ex": "The novel deals with suicide."
+        "cn": "机会；时机",
+        "ex": "Education gives opportunity."
+      },
+      {
+        "w": "path",
+        "ph": "/pɑːθ/",
+        "pos": "n.",
+        "cn": "小路；途径",
+        "ex": "The path leads to the lake."
+      },
+      {
+        "w": "trend",
+        "ph": "/trend/",
+        "pos": "n.",
+        "cn": "趋势；倾向",
+        "ex": "There is a trend toward remote work."
+      },
+      {
+        "w": "presume",
+        "ph": "/prɪˈzjuːm/",
+        "pos": "v.",
+        "cn": "假定；擅自",
+        "ex": "I presume you are tired."
+      },
+      {
+        "w": "grateful",
+        "ph": "/ˈɡreɪtfl/",
+        "pos": "adj.",
+        "cn": "感激的；感谢的",
+        "ex": "I am grateful for your help."
       }
     ],
     "quiz": {
-      "q": "More and more people realize the ______ of protecting the environment.",
+      "q": "It is difficult to ______ the exact cause of the accident.",
       "o": [
-        "importance",
-        "improvement",
-        "imagination",
-        "invitation"
+        "determine",
+        "decline",
+        "decorate",
+        "decrease"
       ],
       "a": 0,
-      "why": "the importance of… 意为“……的重要性”。",
-      "level": "CET-4"
+      "why": "determine 确定；decline 下降/婉拒；decorate 装饰。",
+      "level": "CET-6"
     },
     "tip": {
       "tag": "听力",
-      "text": "听力技巧：提前读题划关键词（时间、地点、数字、人物关系），听到同义替换即为答案。"
+      "text": "听力数字：-teen 与 -ty 重音不同，13/30、15/50 最易听混，注意尾音 n / t。"
     },
     "listening": {
-      "title": "短文 2 · 人工智能",
-      "q": "What can the new tool help users do?",
+      "title": "短文 3 · 阅读习惯",
+      "q": "What does the speaker suggest students do?",
       "o": [
-        "Cook meals",
-        "Translate languages",
-        "Drive a car",
-        "Write music"
+        "Read faster",
+        "Read every day",
+        "Read only textbooks",
+        "Read on screens"
       ],
       "a": 1,
-      "script": "Artificial intelligence is changing our lives. A new tool can translate between dozens of languages in seconds. It helps travelers talk with local people and helps students read foreign books."
+      "script": "Good readers read a little every day. You do not need to finish a thick book at once. Even ten pages a day builds knowledge and improves your writing over time."
     },
     "sentence": {
-      "en": "We celebrated her birthday with cake.",
-      "word": "celebrate",
-      "cn": "庆祝；颂扬"
+      "en": "There is a trend toward remote work.",
+      "word": "trend",
+      "cn": "趋势；倾向"
     }
   },
   "meta": {

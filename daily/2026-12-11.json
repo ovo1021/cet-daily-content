@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "publishAt": "2026-12-11T00:10:00+08:00",
+  "day": 194,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-11 · 今日词包 Day 194",
+    "words": [
+      {
+        "w": "screen",
+        "ph": "/skriːn/",
+        "pos": "n./v.",
+        "cn": "屏幕；放映；筛查",
+        "ex": "The movie was screened outdoors."
+      },
+      {
+        "w": "reserve",
+        "ph": "/rɪˈzɜːv/",
+        "pos": "v./n.",
+        "cn": "保留；预定；储备",
+        "ex": "I reserved a table for two."
+      },
+      {
+        "w": "destiny",
+        "ph": "/ˈdestəni/",
+        "pos": "n.",
+        "cn": "命运；定数",
+        "ex": "He believed in his own destiny."
+      },
+      {
+        "w": "eager",
+        "ph": "/ˈiːɡə/",
+        "pos": "adj.",
+        "cn": "渴望的；热切的",
+        "ex": "She is eager to start the new job."
+      },
+      {
+        "w": "excursion",
+        "ph": "/ɪkˈskɜːʃn/",
+        "pos": "n.",
+        "cn": "远足；短途旅行",
+        "ex": "We went on a day excursion."
+      },
+      {
+        "w": "precious",
+        "ph": "/ˈpreʃəs/",
+        "pos": "adj.",
+        "cn": "珍贵的；宝贵的",
+        "ex": "Time is precious."
+      }
+    ],
+    "quiz": {
+      "q": "The manager ______ the importance of teamwork again and again in his speech.",
+      "o": [
+        "emphasized",
+        "entertained",
+        "estimated",
+        "eliminated"
+      ],
+      "a": 0,
+      "why": "emphasize 强调；entertain 使娱乐；estimate 估计。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "技巧",
+      "text": "艾宾浩斯复习：学完 1、2、4、7、15、30 天后各复习一次，记忆留存率最高。"
+    },
+    "listening": {
+      "title": "短对话 4 · 失物",
+      "q": "What is the man looking for?",
+      "o": [
+        "His keys",
+        "His student ID card",
+        "His wallet",
+        "His phone"
+      ],
+      "a": 1,
+      "script": "I cannot find my student ID card. Did you check your backpack? It might be inside."
+    },
+    "sentence": {
+      "en": "She is eager to start the new job.",
+      "word": "eager",
+      "cn": "渴望的；热切的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

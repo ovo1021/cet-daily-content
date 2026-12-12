@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-12",
+  "publishAt": "2026-12-12T00:10:00+08:00",
+  "day": 195,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-12 · 今日词包 Day 195",
+    "words": [
+      {
+        "w": "simplify",
+        "ph": "/ˈsɪmplɪfaɪ/",
+        "pos": "v.",
+        "cn": "简化；使简易",
+        "ex": "We simplified the process."
+      },
+      {
+        "w": "document",
+        "ph": "/ˈdɒkjumənt/",
+        "pos": "n./v.",
+        "cn": "文件；记录",
+        "ex": "Keep the document in a safe place."
+      },
+      {
+        "w": "inquire",
+        "ph": "/ɪnˈkwaɪə/",
+        "pos": "v.",
+        "cn": "询问；调查",
+        "ex": "I inquired about the price."
+      },
+      {
+        "w": "learned",
+        "ph": "/ˈlɜːnɪd/",
+        "pos": "adj.",
+        "cn": "有学问的；博学的",
+        "ex": "He is a learned professor."
+      },
+      {
+        "w": "terminal",
+        "ph": "/ˈtɜːmɪnl/",
+        "pos": "n./adj.",
+        "cn": "终点站；晚期的",
+        "ex": "He is in the terminal stage."
+      },
+      {
+        "w": "convenient",
+        "ph": "/kənˈviːniənt/",
+        "pos": "adj.",
+        "cn": "方便的；便利的",
+        "ex": "The subway is convenient for commuters."
+      }
+    ],
+    "quiz": {
+      "q": "The science museum is open every day ______ Monday.",
+      "o": [
+        "except",
+        "expect",
+        "accept",
+        "affect"
+      ],
+      "a": 0,
+      "why": "except 除……之外；注意区分 expect(期待)/accept(接受)。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "技巧",
+      "text": "背词不孤立：把单词放进例句和搭配里记（如 take measures to do 采取措施）。"
+    },
+    "listening": {
+      "title": "短对话 5 · 天气",
+      "q": "What will the weather be like tomorrow?",
+      "o": [
+        "Sunny",
+        "Rainy",
+        "Cloudy",
+        "Snowy"
+      ],
+      "a": 1,
+      "script": "The weather report says it will rain tomorrow. Then we have to cancel the picnic."
+    },
+    "sentence": {
+      "en": "The subway is convenient for commuters.",
+      "word": "convenient",
+      "cn": "方便的；便利的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

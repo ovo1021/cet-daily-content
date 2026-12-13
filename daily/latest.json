@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-12",
-  "publishAt": "2026-12-12T00:10:00+08:00",
-  "day": 195,
+  "date": "2026-12-13",
+  "publishAt": "2026-12-13T00:10:00+08:00",
+  "day": 196,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-12 · 今日词包 Day 195",
+    "headline": "2026-12-13 · 今日词包 Day 196",
     "words": [
       {
-        "w": "simplify",
-        "ph": "/ˈsɪmplɪfaɪ/",
-        "pos": "v.",
-        "cn": "简化；使简易",
-        "ex": "We simplified the process."
-      },
-      {
-        "w": "document",
-        "ph": "/ˈdɒkjumənt/",
+        "w": "order",
+        "ph": "/ˈɔːdə/",
         "pos": "n./v.",
-        "cn": "文件；记录",
-        "ex": "Keep the document in a safe place."
+        "cn": "顺序；命令；订购",
+        "ex": "Please order the books by date."
       },
       {
-        "w": "inquire",
-        "ph": "/ɪnˈkwaɪə/",
-        "pos": "v.",
-        "cn": "询问；调查",
-        "ex": "I inquired about the price."
-      },
-      {
-        "w": "learned",
-        "ph": "/ˈlɜːnɪd/",
-        "pos": "adj.",
-        "cn": "有学问的；博学的",
-        "ex": "He is a learned professor."
-      },
-      {
-        "w": "terminal",
-        "ph": "/ˈtɜːmɪnl/",
+        "w": "individual",
+        "ph": "/ˌɪndɪˈvɪdʒuəl/",
         "pos": "n./adj.",
-        "cn": "终点站；晚期的",
-        "ex": "He is in the terminal stage."
+        "cn": "个人；个体的",
+        "ex": "Each individual has rights."
       },
       {
-        "w": "convenient",
-        "ph": "/kənˈviːniənt/",
+        "w": "racial",
+        "ph": "/ˈreɪʃl/",
         "pos": "adj.",
-        "cn": "方便的；便利的",
-        "ex": "The subway is convenient for commuters."
+        "cn": "种族的",
+        "ex": "Racial equality is important."
+      },
+      {
+        "w": "undo",
+        "ph": "/ʌnˈduː/",
+        "pos": "v.",
+        "cn": "解开；取消",
+        "ex": "You cannot undo the past."
+      },
+      {
+        "w": "counter",
+        "ph": "/ˈkaʊntə/",
+        "pos": "n.",
+        "cn": "柜台；计数器",
+        "ex": "Pay at the counter before leaving."
+      },
+      {
+        "w": "greedy",
+        "ph": "/ˈɡriːdi/",
+        "pos": "adj.",
+        "cn": "贪婪的",
+        "ex": "The greedy child ate all the candy."
       }
     ],
     "quiz": {
-      "q": "The science museum is open every day ______ Monday.",
+      "q": "After months of consideration, she made a ______ decision to study abroad next year.",
       "o": [
-        "except",
-        "expect",
-        "accept",
-        "affect"
+        "final",
+        "financial",
+        "former",
+        "familiar"
       ],
       "a": 0,
-      "why": "except 除……之外；注意区分 expect(期待)/accept(接受)。",
-      "level": "CET-4"
+      "why": "make a final decision 做最终决定。",
+      "level": "CET-6"
     },
     "tip": {
-      "tag": "技巧",
-      "text": "背词不孤立：把单词放进例句和搭配里记（如 take measures to do 采取措施）。"
+      "tag": "应试",
+      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
     },
     "listening": {
-      "title": "短对话 5 · 天气",
-      "q": "What will the weather be like tomorrow?",
+      "title": "短对话 6 · 预约",
+      "q": "When can the student talk with the professor?",
       "o": [
-        "Sunny",
-        "Rainy",
-        "Cloudy",
-        "Snowy"
+        "On Monday morning",
+        "On Friday afternoon",
+        "On Saturday",
+        "This evening"
       ],
       "a": 1,
-      "script": "The weather report says it will rain tomorrow. Then we have to cancel the picnic."
+      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
     },
     "sentence": {
-      "en": "The subway is convenient for commuters.",
-      "word": "convenient",
-      "cn": "方便的；便利的"
+      "en": "The greedy child ate all the candy.",
+      "word": "greedy",
+      "cn": "贪婪的"
     }
   },
   "meta": {

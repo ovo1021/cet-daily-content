@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "publishAt": "2026-12-13T00:10:00+08:00",
+  "day": 196,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-13 · 今日词包 Day 196",
+    "words": [
+      {
+        "w": "order",
+        "ph": "/ˈɔːdə/",
+        "pos": "n./v.",
+        "cn": "顺序；命令；订购",
+        "ex": "Please order the books by date."
+      },
+      {
+        "w": "individual",
+        "ph": "/ˌɪndɪˈvɪdʒuəl/",
+        "pos": "n./adj.",
+        "cn": "个人；个体的",
+        "ex": "Each individual has rights."
+      },
+      {
+        "w": "racial",
+        "ph": "/ˈreɪʃl/",
+        "pos": "adj.",
+        "cn": "种族的",
+        "ex": "Racial equality is important."
+      },
+      {
+        "w": "undo",
+        "ph": "/ʌnˈduː/",
+        "pos": "v.",
+        "cn": "解开；取消",
+        "ex": "You cannot undo the past."
+      },
+      {
+        "w": "counter",
+        "ph": "/ˈkaʊntə/",
+        "pos": "n.",
+        "cn": "柜台；计数器",
+        "ex": "Pay at the counter before leaving."
+      },
+      {
+        "w": "greedy",
+        "ph": "/ˈɡriːdi/",
+        "pos": "adj.",
+        "cn": "贪婪的",
+        "ex": "The greedy child ate all the candy."
+      }
+    ],
+    "quiz": {
+      "q": "After months of consideration, she made a ______ decision to study abroad next year.",
+      "o": [
+        "final",
+        "financial",
+        "former",
+        "familiar"
+      ],
+      "a": 0,
+      "why": "make a final decision 做最终决定。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "应试",
+      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+    },
+    "listening": {
+      "title": "短对话 6 · 预约",
+      "q": "When can the student talk with the professor?",
+      "o": [
+        "On Monday morning",
+        "On Friday afternoon",
+        "On Saturday",
+        "This evening"
+      ],
+      "a": 1,
+      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
+    },
+    "sentence": {
+      "en": "The greedy child ate all the candy.",
+      "word": "greedy",
+      "cn": "贪婪的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

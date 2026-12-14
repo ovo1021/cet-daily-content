@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "publishAt": "2026-12-14T00:10:00+08:00",
+  "day": 197,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-14 · 今日词包 Day 197",
+    "words": [
+      {
+        "w": "superficial",
+        "ph": "/ˌsuːpəˈfɪʃl/",
+        "pos": "adj.",
+        "cn": "表面的；肤浅的",
+        "ex": "His knowledge is superficial."
+      },
+      {
+        "w": "prescribe",
+        "ph": "/prɪˈskraɪb/",
+        "pos": "v.",
+        "cn": "开处方；规定",
+        "ex": "The doctor prescribed some medicine."
+      },
+      {
+        "w": "conclude",
+        "ph": "/kənˈkluːd/",
+        "pos": "v.",
+        "cn": "得出结论；结束",
+        "ex": "We concluded the meeting at noon."
+      },
+      {
+        "w": "arise",
+        "ph": "/əˈraɪz/",
+        "pos": "v.",
+        "cn": "出现；升起",
+        "ex": "New problems may arise at any time."
+      },
+      {
+        "w": "elaborate",
+        "ph": "/ɪˈlæbərət/",
+        "pos": "adj./v.",
+        "cn": "精心制作的；详尽阐述",
+        "ex": "Please elaborate on your idea."
+      },
+      {
+        "w": "proceed",
+        "ph": "/prəˈsiːd/",
+        "pos": "v.",
+        "cn": "继续进行；着手",
+        "ex": "We proceeded with the plan."
+      }
+    ],
+    "quiz": {
+      "q": "You are supposed to ______ the library books on time.",
+      "o": [
+        "return",
+        "remain",
+        "repair",
+        "repeat"
+      ],
+      "a": 0,
+      "why": "return the books 还书；be supposed to 应该。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "词根",
+      "text": "-able / -ible 表“可…的”：available 可获得的、reasonable 合理的、flexible 灵活的。"
+    },
+    "listening": {
+      "title": "短对话 7 · 购物",
+      "q": "How much does the shirt cost today?",
+      "o": [
+        "20 dollars",
+        "15 dollars",
+        "25 dollars",
+        "5 dollars"
+      ],
+      "a": 1,
+      "script": "This shirt was twenty dollars, but it is on sale for fifteen today. Great, I will take it."
+    },
+    "sentence": {
+      "en": "The doctor prescribed some medicine.",
+      "word": "prescribe",
+      "cn": "开处方；规定"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

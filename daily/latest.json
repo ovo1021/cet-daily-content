@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-13",
-  "publishAt": "2026-12-13T00:10:00+08:00",
-  "day": 196,
+  "date": "2026-12-14",
+  "publishAt": "2026-12-14T00:10:00+08:00",
+  "day": 197,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-13 · 今日词包 Day 196",
+    "headline": "2026-12-14 · 今日词包 Day 197",
     "words": [
       {
-        "w": "order",
-        "ph": "/ˈɔːdə/",
-        "pos": "n./v.",
-        "cn": "顺序；命令；订购",
-        "ex": "Please order the books by date."
-      },
-      {
-        "w": "individual",
-        "ph": "/ˌɪndɪˈvɪdʒuəl/",
-        "pos": "n./adj.",
-        "cn": "个人；个体的",
-        "ex": "Each individual has rights."
-      },
-      {
-        "w": "racial",
-        "ph": "/ˈreɪʃl/",
+        "w": "superficial",
+        "ph": "/ˌsuːpəˈfɪʃl/",
         "pos": "adj.",
-        "cn": "种族的",
-        "ex": "Racial equality is important."
+        "cn": "表面的；肤浅的",
+        "ex": "His knowledge is superficial."
       },
       {
-        "w": "undo",
-        "ph": "/ʌnˈduː/",
+        "w": "prescribe",
+        "ph": "/prɪˈskraɪb/",
         "pos": "v.",
-        "cn": "解开；取消",
-        "ex": "You cannot undo the past."
+        "cn": "开处方；规定",
+        "ex": "The doctor prescribed some medicine."
       },
       {
-        "w": "counter",
-        "ph": "/ˈkaʊntə/",
-        "pos": "n.",
-        "cn": "柜台；计数器",
-        "ex": "Pay at the counter before leaving."
+        "w": "conclude",
+        "ph": "/kənˈkluːd/",
+        "pos": "v.",
+        "cn": "得出结论；结束",
+        "ex": "We concluded the meeting at noon."
       },
       {
-        "w": "greedy",
-        "ph": "/ˈɡriːdi/",
-        "pos": "adj.",
-        "cn": "贪婪的",
-        "ex": "The greedy child ate all the candy."
+        "w": "arise",
+        "ph": "/əˈraɪz/",
+        "pos": "v.",
+        "cn": "出现；升起",
+        "ex": "New problems may arise at any time."
+      },
+      {
+        "w": "elaborate",
+        "ph": "/ɪˈlæbərət/",
+        "pos": "adj./v.",
+        "cn": "精心制作的；详尽阐述",
+        "ex": "Please elaborate on your idea."
+      },
+      {
+        "w": "proceed",
+        "ph": "/prəˈsiːd/",
+        "pos": "v.",
+        "cn": "继续进行；着手",
+        "ex": "We proceeded with the plan."
       }
     ],
     "quiz": {
-      "q": "After months of consideration, she made a ______ decision to study abroad next year.",
+      "q": "You are supposed to ______ the library books on time.",
       "o": [
-        "final",
-        "financial",
-        "former",
-        "familiar"
+        "return",
+        "remain",
+        "repair",
+        "repeat"
       ],
       "a": 0,
-      "why": "make a final decision 做最终决定。",
-      "level": "CET-6"
+      "why": "return the books 还书；be supposed to 应该。",
+      "level": "CET-4"
     },
     "tip": {
-      "tag": "应试",
-      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+      "tag": "词根",
+      "text": "-able / -ible 表“可…的”：available 可获得的、reasonable 合理的、flexible 灵活的。"
     },
     "listening": {
-      "title": "短对话 6 · 预约",
-      "q": "When can the student talk with the professor?",
+      "title": "短对话 7 · 购物",
+      "q": "How much does the shirt cost today?",
       "o": [
-        "On Monday morning",
-        "On Friday afternoon",
-        "On Saturday",
-        "This evening"
+        "20 dollars",
+        "15 dollars",
+        "25 dollars",
+        "5 dollars"
       ],
       "a": 1,
-      "script": "Professor, could I talk to you about my paper? Sure. I am free on Friday afternoon."
+      "script": "This shirt was twenty dollars, but it is on sale for fifteen today. Great, I will take it."
     },
     "sentence": {
-      "en": "The greedy child ate all the candy.",
-      "word": "greedy",
-      "cn": "贪婪的"
+      "en": "The doctor prescribed some medicine.",
+      "word": "prescribe",
+      "cn": "开处方；规定"
     }
   },
   "meta": {

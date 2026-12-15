@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-15",
+  "publishAt": "2026-12-15T00:10:00+08:00",
+  "day": 198,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-15 · 今日词包 Day 198",
+    "words": [
+      {
+        "w": "dreadful",
+        "ph": "/ˈdredfl/",
+        "pos": "adj.",
+        "cn": "可怕的；糟透的",
+        "ex": "The weather was dreadful all week."
+      },
+      {
+        "w": "broad",
+        "ph": "/brɔːd/",
+        "pos": "adj.",
+        "cn": "宽的；广泛的",
+        "ex": "The river is broad and deep."
+      },
+      {
+        "w": "violate",
+        "ph": "/ˈvaɪəleɪt/",
+        "pos": "v.",
+        "cn": "违反；侵犯",
+        "ex": "He violated the agreement."
+      },
+      {
+        "w": "ingredient",
+        "ph": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "cn": "成分；要素",
+        "ex": "Flour is an ingredient of bread."
+      },
+      {
+        "w": "withstand",
+        "ph": "/wɪðˈstænd/",
+        "pos": "v.",
+        "cn": "经受住；承受",
+        "ex": "The bridge withstood the storm."
+      },
+      {
+        "w": "interact",
+        "ph": "/ˌɪntərˈækt/",
+        "pos": "v.",
+        "cn": "相互作用；交流",
+        "ex": "Teachers interact with students."
+      }
+    ],
+    "quiz": {
+      "q": "We should ______ every opportunity to practise our spoken English.",
+      "o": [
+        "seize",
+        "size",
+        "site",
+        "sigh"
+      ],
+      "a": 0,
+      "why": "seize the opportunity 抓住机会。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "词根",
+      "text": "pre- 表“预先”：predict 预言、preview 预习、prevent 阻止、prepare 准备。"
+    },
+    "listening": {
+      "title": "短对话 8 · 爱好",
+      "q": "What is the woman's hobby?",
+      "o": [
+        "Collecting stamps",
+        "Playing chess",
+        "Taking photos",
+        "Cooking"
+      ],
+      "a": 0,
+      "script": "What do you like to do in your spare time? I enjoy collecting stamps."
+    },
+    "sentence": {
+      "en": "The weather was dreadful all week.",
+      "word": "dreadful",
+      "cn": "可怕的；糟透的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

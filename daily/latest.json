@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-14",
-  "publishAt": "2026-12-14T00:10:00+08:00",
-  "day": 197,
+  "date": "2026-12-15",
+  "publishAt": "2026-12-15T00:10:00+08:00",
+  "day": 198,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-14 · 今日词包 Day 197",
+    "headline": "2026-12-15 · 今日词包 Day 198",
     "words": [
       {
-        "w": "superficial",
-        "ph": "/ˌsuːpəˈfɪʃl/",
+        "w": "dreadful",
+        "ph": "/ˈdredfl/",
         "pos": "adj.",
-        "cn": "表面的；肤浅的",
-        "ex": "His knowledge is superficial."
+        "cn": "可怕的；糟透的",
+        "ex": "The weather was dreadful all week."
       },
       {
-        "w": "prescribe",
-        "ph": "/prɪˈskraɪb/",
+        "w": "broad",
+        "ph": "/brɔːd/",
+        "pos": "adj.",
+        "cn": "宽的；广泛的",
+        "ex": "The river is broad and deep."
+      },
+      {
+        "w": "violate",
+        "ph": "/ˈvaɪəleɪt/",
         "pos": "v.",
-        "cn": "开处方；规定",
-        "ex": "The doctor prescribed some medicine."
+        "cn": "违反；侵犯",
+        "ex": "He violated the agreement."
       },
       {
-        "w": "conclude",
-        "ph": "/kənˈkluːd/",
+        "w": "ingredient",
+        "ph": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "cn": "成分；要素",
+        "ex": "Flour is an ingredient of bread."
+      },
+      {
+        "w": "withstand",
+        "ph": "/wɪðˈstænd/",
         "pos": "v.",
-        "cn": "得出结论；结束",
-        "ex": "We concluded the meeting at noon."
+        "cn": "经受住；承受",
+        "ex": "The bridge withstood the storm."
       },
       {
-        "w": "arise",
-        "ph": "/əˈraɪz/",
+        "w": "interact",
+        "ph": "/ˌɪntərˈækt/",
         "pos": "v.",
-        "cn": "出现；升起",
-        "ex": "New problems may arise at any time."
-      },
-      {
-        "w": "elaborate",
-        "ph": "/ɪˈlæbərət/",
-        "pos": "adj./v.",
-        "cn": "精心制作的；详尽阐述",
-        "ex": "Please elaborate on your idea."
-      },
-      {
-        "w": "proceed",
-        "ph": "/prəˈsiːd/",
-        "pos": "v.",
-        "cn": "继续进行；着手",
-        "ex": "We proceeded with the plan."
+        "cn": "相互作用；交流",
+        "ex": "Teachers interact with students."
       }
     ],
     "quiz": {
-      "q": "You are supposed to ______ the library books on time.",
+      "q": "We should ______ every opportunity to practise our spoken English.",
       "o": [
-        "return",
-        "remain",
-        "repair",
-        "repeat"
+        "seize",
+        "size",
+        "site",
+        "sigh"
       ],
       "a": 0,
-      "why": "return the books 还书；be supposed to 应该。",
-      "level": "CET-4"
+      "why": "seize the opportunity 抓住机会。",
+      "level": "CET-6"
     },
     "tip": {
       "tag": "词根",
-      "text": "-able / -ible 表“可…的”：available 可获得的、reasonable 合理的、flexible 灵活的。"
+      "text": "pre- 表“预先”：predict 预言、preview 预习、prevent 阻止、prepare 准备。"
     },
     "listening": {
-      "title": "短对话 7 · 购物",
-      "q": "How much does the shirt cost today?",
+      "title": "短对话 8 · 爱好",
+      "q": "What is the woman's hobby?",
       "o": [
-        "20 dollars",
-        "15 dollars",
-        "25 dollars",
-        "5 dollars"
+        "Collecting stamps",
+        "Playing chess",
+        "Taking photos",
+        "Cooking"
       ],
-      "a": 1,
-      "script": "This shirt was twenty dollars, but it is on sale for fifteen today. Great, I will take it."
+      "a": 0,
+      "script": "What do you like to do in your spare time? I enjoy collecting stamps."
     },
     "sentence": {
-      "en": "The doctor prescribed some medicine.",
-      "word": "prescribe",
-      "cn": "开处方；规定"
+      "en": "The weather was dreadful all week.",
+      "word": "dreadful",
+      "cn": "可怕的；糟透的"
     }
   },
   "meta": {

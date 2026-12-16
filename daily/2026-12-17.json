@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "publishAt": "2026-12-17T00:10:00+08:00",
+  "day": 200,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-17 · 今日词包 Day 200",
+    "words": [
+      {
+        "w": "greedy",
+        "ph": "/ˈɡriːdi/",
+        "pos": "adj.",
+        "cn": "贪婪的",
+        "ex": "The greedy child ate all the candy."
+      },
+      {
+        "w": "hatred",
+        "ph": "/ˈheɪtrɪd/",
+        "pos": "n.",
+        "cn": "憎恨；厌恶",
+        "ex": "He felt hatred for the liar."
+      },
+      {
+        "w": "concept",
+        "ph": "/ˈkɒnsept/",
+        "pos": "n.",
+        "cn": "概念；观念",
+        "ex": "The concept of time differs by culture."
+      },
+      {
+        "w": "vision",
+        "ph": "/ˈvɪʒn/",
+        "pos": "n.",
+        "cn": "视力； vision；远见",
+        "ex": "She has a clear vision."
+      },
+      {
+        "w": "equality",
+        "ph": "/iˈkwɒləti/",
+        "pos": "n.",
+        "cn": "平等；同等",
+        "ex": "The law guarantees equality for all."
+      },
+      {
+        "w": "fault",
+        "ph": "/fɔːlt/",
+        "pos": "n.",
+        "cn": "过错；故障",
+        "ex": "It is my fault that we lost."
+      }
+    ],
+    "quiz": {
+      "q": "Her outstanding performance won ______ from both teachers and classmates.",
+      "o": [
+        "admiration",
+        "admission",
+        "administration",
+        "ambition"
+      ],
+      "a": 0,
+      "why": "win admiration 赢得赞赏；admission 准许进入。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+    },
+    "listening": {
+      "title": "短对话 10 · 看病",
+      "q": "What is wrong with the woman?",
+      "o": [
+        "She has a headache",
+        "She has a fever",
+        "She hurt her leg",
+        "She cannot sleep"
+      ],
+      "a": 1,
+      "script": "You look pale. I think I have a fever and my throat hurts. Let me take your temperature."
+    },
+    "sentence": {
+      "en": "The concept of time differs by culture.",
+      "word": "concept",
+      "cn": "概念；观念"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

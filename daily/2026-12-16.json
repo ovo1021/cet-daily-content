@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-16",
+  "publishAt": "2026-12-16T00:10:00+08:00",
+  "day": 199,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-16 · 今日词包 Day 199",
+    "words": [
+      {
+        "w": "peculiar",
+        "ph": "/pɪˈkjuːliə/",
+        "pos": "adj.",
+        "cn": "奇怪的；特有的",
+        "ex": "This food has a peculiar taste."
+      },
+      {
+        "w": "prevail",
+        "ph": "/prɪˈveɪl/",
+        "pos": "v.",
+        "cn": "盛行；获胜",
+        "ex": "Justice will prevail."
+      },
+      {
+        "w": "outdoor",
+        "ph": "/ˈaʊtdɔː/",
+        "pos": "adj.",
+        "cn": "户外的；露天的",
+        "ex": "They enjoy outdoor sports."
+      },
+      {
+        "w": "vessel",
+        "ph": "/ˈvesl/",
+        "pos": "n.",
+        "cn": "船；容器；血管",
+        "ex": "The vessel sailed at dawn."
+      },
+      {
+        "w": "investigate",
+        "ph": "/ɪnˈvestɪɡeɪt/",
+        "pos": "v.",
+        "cn": "调查；研究",
+        "ex": "The police investigated the crime."
+      },
+      {
+        "w": "drought",
+        "ph": "/draʊt/",
+        "pos": "n.",
+        "cn": "干旱；久旱",
+        "ex": "The drought ruined the harvest."
+      }
+    ],
+    "quiz": {
+      "q": "The doctor advised him to stop smoking, but he did not take the ______ seriously.",
+      "o": [
+        "advice",
+        "advance",
+        "advantage",
+        "adventure"
+      ],
+      "a": 0,
+      "why": "take the advice 意为“听从建议”。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "词根",
+      "text": "re- 表“再次/返回”：review 复习、return 返回、recycle 回收、renew 更新。"
+    },
+    "listening": {
+      "title": "短对话 9 · 借书",
+      "q": "What does the man want to do?",
+      "o": [
+        "Borrow a book",
+        "Return a book",
+        "Buy a dictionary",
+        "Renew his card"
+      ],
+      "a": 0,
+      "script": "Excuse me, can I borrow this novel? Sure, but you need your library card. Here you are."
+    },
+    "sentence": {
+      "en": "The police investigated the crime.",
+      "word": "investigate",
+      "cn": "调查；研究"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

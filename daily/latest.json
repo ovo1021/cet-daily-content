@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-15",
-  "publishAt": "2026-12-15T00:10:00+08:00",
-  "day": 198,
+  "date": "2026-12-16",
+  "publishAt": "2026-12-16T00:10:00+08:00",
+  "day": 199,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-15 · 今日词包 Day 198",
+    "headline": "2026-12-16 · 今日词包 Day 199",
     "words": [
       {
-        "w": "dreadful",
-        "ph": "/ˈdredfl/",
+        "w": "peculiar",
+        "ph": "/pɪˈkjuːliə/",
         "pos": "adj.",
-        "cn": "可怕的；糟透的",
-        "ex": "The weather was dreadful all week."
+        "cn": "奇怪的；特有的",
+        "ex": "This food has a peculiar taste."
       },
       {
-        "w": "broad",
-        "ph": "/brɔːd/",
-        "pos": "adj.",
-        "cn": "宽的；广泛的",
-        "ex": "The river is broad and deep."
-      },
-      {
-        "w": "violate",
-        "ph": "/ˈvaɪəleɪt/",
+        "w": "prevail",
+        "ph": "/prɪˈveɪl/",
         "pos": "v.",
-        "cn": "违反；侵犯",
-        "ex": "He violated the agreement."
+        "cn": "盛行；获胜",
+        "ex": "Justice will prevail."
       },
       {
-        "w": "ingredient",
-        "ph": "/ɪnˈɡriːdiənt/",
+        "w": "outdoor",
+        "ph": "/ˈaʊtdɔː/",
+        "pos": "adj.",
+        "cn": "户外的；露天的",
+        "ex": "They enjoy outdoor sports."
+      },
+      {
+        "w": "vessel",
+        "ph": "/ˈvesl/",
         "pos": "n.",
-        "cn": "成分；要素",
-        "ex": "Flour is an ingredient of bread."
+        "cn": "船；容器；血管",
+        "ex": "The vessel sailed at dawn."
       },
       {
-        "w": "withstand",
-        "ph": "/wɪðˈstænd/",
+        "w": "investigate",
+        "ph": "/ɪnˈvestɪɡeɪt/",
         "pos": "v.",
-        "cn": "经受住；承受",
-        "ex": "The bridge withstood the storm."
+        "cn": "调查；研究",
+        "ex": "The police investigated the crime."
       },
       {
-        "w": "interact",
-        "ph": "/ˌɪntərˈækt/",
-        "pos": "v.",
-        "cn": "相互作用；交流",
-        "ex": "Teachers interact with students."
+        "w": "drought",
+        "ph": "/draʊt/",
+        "pos": "n.",
+        "cn": "干旱；久旱",
+        "ex": "The drought ruined the harvest."
       }
     ],
     "quiz": {
-      "q": "We should ______ every opportunity to practise our spoken English.",
+      "q": "The doctor advised him to stop smoking, but he did not take the ______ seriously.",
       "o": [
-        "seize",
-        "size",
-        "site",
-        "sigh"
+        "advice",
+        "advance",
+        "advantage",
+        "adventure"
       ],
       "a": 0,
-      "why": "seize the opportunity 抓住机会。",
-      "level": "CET-6"
+      "why": "take the advice 意为“听从建议”。",
+      "level": "CET-4"
     },
     "tip": {
       "tag": "词根",
-      "text": "pre- 表“预先”：predict 预言、preview 预习、prevent 阻止、prepare 准备。"
+      "text": "re- 表“再次/返回”：review 复习、return 返回、recycle 回收、renew 更新。"
     },
     "listening": {
-      "title": "短对话 8 · 爱好",
-      "q": "What is the woman's hobby?",
+      "title": "短对话 9 · 借书",
+      "q": "What does the man want to do?",
       "o": [
-        "Collecting stamps",
-        "Playing chess",
-        "Taking photos",
-        "Cooking"
+        "Borrow a book",
+        "Return a book",
+        "Buy a dictionary",
+        "Renew his card"
       ],
       "a": 0,
-      "script": "What do you like to do in your spare time? I enjoy collecting stamps."
+      "script": "Excuse me, can I borrow this novel? Sure, but you need your library card. Here you are."
     },
     "sentence": {
-      "en": "The weather was dreadful all week.",
-      "word": "dreadful",
-      "cn": "可怕的；糟透的"
+      "en": "The police investigated the crime.",
+      "word": "investigate",
+      "cn": "调查；研究"
     }
   },
   "meta": {

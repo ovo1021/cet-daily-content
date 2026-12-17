@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-17",
-  "publishAt": "2026-12-17T00:10:00+08:00",
-  "day": 200,
+  "date": "2026-12-18",
+  "publishAt": "2026-12-18T00:10:00+08:00",
+  "day": 201,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-17 · 今日词包 Day 200",
+    "headline": "2026-12-18 · 今日词包 Day 201",
     "words": [
       {
-        "w": "greedy",
-        "ph": "/ˈɡriːdi/",
+        "w": "bachelor",
+        "ph": "/ˈbætʃələ/",
+        "pos": "n.",
+        "cn": "学士；单身汉",
+        "ex": "He earned a bachelor degree in law."
+      },
+      {
+        "w": "undertake",
+        "ph": "/ˌʌndəˈteɪk/",
+        "pos": "v.",
+        "cn": "承担；从事",
+        "ex": "He undertook the task willingly."
+      },
+      {
+        "w": "literary",
+        "ph": "/ˈlɪtərəri/",
         "pos": "adj.",
-        "cn": "贪婪的",
-        "ex": "The greedy child ate all the candy."
+        "cn": "文学的",
+        "ex": "He has a literary taste."
       },
       {
-        "w": "hatred",
-        "ph": "/ˈheɪtrɪd/",
+        "w": "turnover",
+        "ph": "/ˈtɜːnəʊvə/",
         "pos": "n.",
-        "cn": "憎恨；厌恶",
-        "ex": "He felt hatred for the liar."
+        "cn": "营业额；流动",
+        "ex": "The staff turnover is high."
       },
       {
-        "w": "concept",
-        "ph": "/ˈkɒnsept/",
-        "pos": "n.",
-        "cn": "概念；观念",
-        "ex": "The concept of time differs by culture."
+        "w": "personal",
+        "ph": "/ˈpɜːsənl/",
+        "pos": "adj.",
+        "cn": "个人的；私人的",
+        "ex": "This is a personal matter."
       },
       {
-        "w": "vision",
-        "ph": "/ˈvɪʒn/",
-        "pos": "n.",
-        "cn": "视力； vision；远见",
-        "ex": "She has a clear vision."
-      },
-      {
-        "w": "equality",
-        "ph": "/iˈkwɒləti/",
-        "pos": "n.",
-        "cn": "平等；同等",
-        "ex": "The law guarantees equality for all."
-      },
-      {
-        "w": "fault",
-        "ph": "/fɔːlt/",
-        "pos": "n.",
-        "cn": "过错；故障",
-        "ex": "It is my fault that we lost."
+        "w": "coincide",
+        "ph": "/ˌkəʊɪnˈsaɪd/",
+        "pos": "v.",
+        "cn": "同时发生；一致",
+        "ex": "Our views coincide on this issue."
       }
     ],
     "quiz": {
-      "q": "Her outstanding performance won ______ from both teachers and classmates.",
+      "q": "The little boy showed great ______ in music and could play the piano at four.",
       "o": [
-        "admiration",
-        "admission",
-        "administration",
-        "ambition"
+        "interest",
+        "interesting",
+        "interested",
+        "interests"
       ],
       "a": 0,
-      "why": "win admiration 赢得赞赏；admission 准许进入。",
-      "level": "CET-6"
+      "why": "show interest in… 对……表现出兴趣。interest 为名词。",
+      "level": "CET-4"
     },
     "tip": {
       "tag": "语法",
-      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+      "text": "虚拟语气（与现在相反）：If I were you, I would study harder. be 动词一律用 were。"
     },
     "listening": {
-      "title": "短对话 10 · 看病",
-      "q": "What is wrong with the woman?",
+      "title": "短对话 11 · 面试",
+      "q": "What job is the woman applying for?",
       "o": [
-        "She has a headache",
-        "She has a fever",
-        "She hurt her leg",
-        "She cannot sleep"
+        "A teacher",
+        "A salesperson",
+        "A designer",
+        "A reporter"
       ],
-      "a": 1,
-      "script": "You look pale. I think I have a fever and my throat hurts. Let me take your temperature."
+      "a": 2,
+      "script": "Why do you want to work in our company? I am a designer and I love creating new products."
     },
     "sentence": {
-      "en": "The concept of time differs by culture.",
-      "word": "concept",
-      "cn": "概念；观念"
+      "en": "He earned a bachelor degree in law.",
+      "word": "bachelor",
+      "cn": "学士；单身汉"
     }
   },
   "meta": {

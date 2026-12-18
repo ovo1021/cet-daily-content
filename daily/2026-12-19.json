@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-19",
+  "publishAt": "2026-12-19T00:10:00+08:00",
+  "day": 202,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-19 · 今日词包 Day 202",
+    "words": [
+      {
+        "w": "rail",
+        "ph": "/reɪl/",
+        "pos": "n.",
+        "cn": "铁轨；栏杆",
+        "ex": "The train left the rails."
+      },
+      {
+        "w": "neglect",
+        "ph": "/nɪˈɡlekt/",
+        "pos": "v./n.",
+        "cn": "忽视；漏做",
+        "ex": "Do not neglect your health."
+      },
+      {
+        "w": "infer",
+        "ph": "/ɪnˈfɜː/",
+        "pos": "v.",
+        "cn": "推断；推论",
+        "ex": "We can infer the cause from the signs."
+      },
+      {
+        "w": "nowhere",
+        "ph": "/ˈnəʊweə/",
+        "pos": "adv.",
+        "cn": "任何地方都不",
+        "ex": "The book was nowhere to be found."
+      },
+      {
+        "w": "avoid",
+        "ph": "/əˈvɔɪd/",
+        "pos": "v.",
+        "cn": "避免；回避",
+        "ex": "You should avoid making the same error."
+      },
+      {
+        "w": "approve",
+        "ph": "/əˈpruːv/",
+        "pos": "v.",
+        "cn": "批准；同意",
+        "ex": "The plan was approved by the committee."
+      }
+    ],
+    "quiz": {
+      "q": "The government has taken measures to ______ the spread of the disease.",
+      "o": [
+        "prevent",
+        "pretend",
+        "present",
+        "preserve"
+      ],
+      "a": 0,
+      "why": "prevent the spread 阻止扩散；preserve 保存。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
+    },
+    "listening": {
+      "title": "短对话 12 · 旅行",
+      "q": "Where did the man go last summer?",
+      "o": [
+        "To the beach",
+        "To the mountains",
+        "To a big city",
+        "To his hometown"
+      ],
+      "a": 3,
+      "script": "Did you travel abroad last summer? No, I went back to my hometown and visited my grandparents."
+    },
+    "sentence": {
+      "en": "You should avoid making the same error.",
+      "word": "avoid",
+      "cn": "避免；回避"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

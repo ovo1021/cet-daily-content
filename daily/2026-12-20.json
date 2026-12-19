@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-20",
+  "publishAt": "2026-12-20T00:10:00+08:00",
+  "day": 203,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-20 · 今日词包 Day 203",
+    "words": [
+      {
+        "w": "excite",
+        "ph": "/ɪkˈsaɪt/",
+        "pos": "v.",
+        "cn": "使兴奋；激起",
+        "ex": "The news excited the crowd."
+      },
+      {
+        "w": "novel",
+        "ph": "/ˈnɒvl/",
+        "pos": "n./adj.",
+        "cn": "小说；新颖的",
+        "ex": "She wrote a historical novel."
+      },
+      {
+        "w": "connect",
+        "ph": "/kəˈnekt/",
+        "pos": "v.",
+        "cn": "连接；联系",
+        "ex": "The bridge connects the two islands."
+      },
+      {
+        "w": "medal",
+        "ph": "/ˈmedl/",
+        "pos": "n.",
+        "cn": "奖章；勋章",
+        "ex": "She won a gold medal."
+      },
+      {
+        "w": "implication",
+        "ph": "/ˌɪmplɪˈkeɪʃn/",
+        "pos": "n.",
+        "cn": "含义；牵连",
+        "ex": "The implication is quite serious."
+      },
+      {
+        "w": "superior",
+        "ph": "/suːˈpɪəriə/",
+        "pos": "adj./n.",
+        "cn": "优越的；上级",
+        "ex": "This brand is superior."
+      }
+    ],
+    "quiz": {
+      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "o": [
+        "held",
+        "took",
+        "made",
+        "had"
+      ],
+      "a": 0,
+      "why": "hold a meeting 举行会议，过去式为 held。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "听力",
+      "text": "听力技巧：提前读题划关键词（时间、地点、数字、人物关系），听到同义替换即为答案。"
+    },
+    "listening": {
+      "title": "长对话 14 · 读书会",
+      "q": "What book are they reading?",
+      "o": [
+        "A novel",
+        "A science book",
+        "A history book",
+        "A travel guide"
+      ],
+      "a": 1,
+      "script": "Our reading club meets on Friday. This month we read a science book about the ocean. I learned a lot from it."
+    },
+    "sentence": {
+      "en": "The bridge connects the two islands.",
+      "word": "connect",
+      "cn": "连接；联系"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

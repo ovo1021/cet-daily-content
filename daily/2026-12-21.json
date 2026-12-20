@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-21",
+  "publishAt": "2026-12-21T00:10:00+08:00",
+  "day": 204,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-21 · 今日词包 Day 204",
+    "words": [
+      {
+        "w": "source",
+        "ph": "/sɔːs/",
+        "pos": "n.",
+        "cn": "来源；根源",
+        "ex": "The sun is the source of energy."
+      },
+      {
+        "w": "receipt",
+        "ph": "/rɪˈsiːt/",
+        "pos": "n.",
+        "cn": "收据；收到",
+        "ex": "Keep the receipt for returns."
+      },
+      {
+        "w": "largely",
+        "ph": "/ˈlɑːdʒli/",
+        "pos": "adv.",
+        "cn": "主要地；大体上",
+        "ex": "The success was largely due to luck."
+      },
+      {
+        "w": "digest",
+        "ph": "/daɪˈdʒest/",
+        "pos": "v.",
+        "cn": "消化；领会",
+        "ex": "It takes time to digest the news."
+      },
+      {
+        "w": "tropical",
+        "ph": "/ˈtrɒpɪkl/",
+        "pos": "adj.",
+        "cn": "热带的",
+        "ex": "The climate is tropical."
+      },
+      {
+        "w": "hunt",
+        "ph": "/hʌnt/",
+        "pos": "v./n.",
+        "cn": "打猎；搜寻",
+        "ex": "They hunted for the lost ring."
+      }
+    ],
+    "quiz": {
+      "q": "It is reported that the new medicine is quite ______ against this kind of disease.",
+      "o": [
+        "effective",
+        "efficient",
+        "expensive",
+        "essential"
+      ],
+      "a": 0,
+      "why": "be effective against… 对……有效；efficient 指“高效的”。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "听力",
+      "text": "听力数字：-teen 与 -ty 重音不同，13/30、15/50 最易听混，注意尾音 n / t。"
+    },
+    "listening": {
+      "title": "长对话 15 · 运动受伤",
+      "q": "What happened to the man?",
+      "o": [
+        "He broke his arm",
+        "He hurt his knee",
+        "He had a cold",
+        "He cut his hand"
+      ],
+      "a": 1,
+      "script": "You did not play basketball today. I hurt my knee during the last match. The doctor said I need rest for two weeks."
+    },
+    "sentence": {
+      "en": "The success was largely due to luck.",
+      "word": "largely",
+      "cn": "主要地；大体上"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-20",
-  "publishAt": "2026-12-20T00:10:00+08:00",
-  "day": 203,
+  "date": "2026-12-21",
+  "publishAt": "2026-12-21T00:10:00+08:00",
+  "day": 204,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-20 · 今日词包 Day 203",
+    "headline": "2026-12-21 · 今日词包 Day 204",
     "words": [
       {
-        "w": "excite",
-        "ph": "/ɪkˈsaɪt/",
-        "pos": "v.",
-        "cn": "使兴奋；激起",
-        "ex": "The news excited the crowd."
-      },
-      {
-        "w": "novel",
-        "ph": "/ˈnɒvl/",
-        "pos": "n./adj.",
-        "cn": "小说；新颖的",
-        "ex": "She wrote a historical novel."
-      },
-      {
-        "w": "connect",
-        "ph": "/kəˈnekt/",
-        "pos": "v.",
-        "cn": "连接；联系",
-        "ex": "The bridge connects the two islands."
-      },
-      {
-        "w": "medal",
-        "ph": "/ˈmedl/",
+        "w": "source",
+        "ph": "/sɔːs/",
         "pos": "n.",
-        "cn": "奖章；勋章",
-        "ex": "She won a gold medal."
+        "cn": "来源；根源",
+        "ex": "The sun is the source of energy."
       },
       {
-        "w": "implication",
-        "ph": "/ˌɪmplɪˈkeɪʃn/",
+        "w": "receipt",
+        "ph": "/rɪˈsiːt/",
         "pos": "n.",
-        "cn": "含义；牵连",
-        "ex": "The implication is quite serious."
+        "cn": "收据；收到",
+        "ex": "Keep the receipt for returns."
       },
       {
-        "w": "superior",
-        "ph": "/suːˈpɪəriə/",
-        "pos": "adj./n.",
-        "cn": "优越的；上级",
-        "ex": "This brand is superior."
+        "w": "largely",
+        "ph": "/ˈlɑːdʒli/",
+        "pos": "adv.",
+        "cn": "主要地；大体上",
+        "ex": "The success was largely due to luck."
+      },
+      {
+        "w": "digest",
+        "ph": "/daɪˈdʒest/",
+        "pos": "v.",
+        "cn": "消化；领会",
+        "ex": "It takes time to digest the news."
+      },
+      {
+        "w": "tropical",
+        "ph": "/ˈtrɒpɪkl/",
+        "pos": "adj.",
+        "cn": "热带的",
+        "ex": "The climate is tropical."
+      },
+      {
+        "w": "hunt",
+        "ph": "/hʌnt/",
+        "pos": "v./n.",
+        "cn": "打猎；搜寻",
+        "ex": "They hunted for the lost ring."
       }
     ],
     "quiz": {
-      "q": "They ______ a class meeting to discuss the plan last Friday.",
+      "q": "It is reported that the new medicine is quite ______ against this kind of disease.",
       "o": [
-        "held",
-        "took",
-        "made",
-        "had"
+        "effective",
+        "efficient",
+        "expensive",
+        "essential"
       ],
       "a": 0,
-      "why": "hold a meeting 举行会议，过去式为 held。",
-      "level": "CET-4"
+      "why": "be effective against… 对……有效；efficient 指“高效的”。",
+      "level": "CET-6"
     },
     "tip": {
       "tag": "听力",
-      "text": "听力技巧：提前读题划关键词（时间、地点、数字、人物关系），听到同义替换即为答案。"
+      "text": "听力数字：-teen 与 -ty 重音不同，13/30、15/50 最易听混，注意尾音 n / t。"
     },
     "listening": {
-      "title": "长对话 14 · 读书会",
-      "q": "What book are they reading?",
+      "title": "长对话 15 · 运动受伤",
+      "q": "What happened to the man?",
       "o": [
-        "A novel",
-        "A science book",
-        "A history book",
-        "A travel guide"
+        "He broke his arm",
+        "He hurt his knee",
+        "He had a cold",
+        "He cut his hand"
       ],
       "a": 1,
-      "script": "Our reading club meets on Friday. This month we read a science book about the ocean. I learned a lot from it."
+      "script": "You did not play basketball today. I hurt my knee during the last match. The doctor said I need rest for two weeks."
     },
     "sentence": {
-      "en": "The bridge connects the two islands.",
-      "word": "connect",
-      "cn": "连接；联系"
+      "en": "The success was largely due to luck.",
+      "word": "largely",
+      "cn": "主要地；大体上"
     }
   },
   "meta": {

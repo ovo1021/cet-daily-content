@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-22",
+  "publishAt": "2026-12-22T00:10:00+08:00",
+  "day": 205,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-22 · 今日词包 Day 205",
+    "words": [
+      {
+        "w": "bother",
+        "ph": "/ˈbɒðə/",
+        "pos": "v.",
+        "cn": "打扰；费心",
+        "ex": "Do not bother him while he is working."
+      },
+      {
+        "w": "exchange",
+        "ph": "/ɪksˈtʃeɪndʒ/",
+        "pos": "n./v.",
+        "cn": "交换；交流",
+        "ex": "We exchanged gifts at the party."
+      },
+      {
+        "w": "superficial",
+        "ph": "/ˌsuːpəˈfɪʃl/",
+        "pos": "adj.",
+        "cn": "表面的；肤浅的",
+        "ex": "His knowledge is superficial."
+      },
+      {
+        "w": "fruitful",
+        "ph": "/ˈfruːtfl/",
+        "pos": "adj.",
+        "cn": "富有成果的；多产的",
+        "ex": "It was a fruitful discussion."
+      },
+      {
+        "w": "quarrel",
+        "ph": "/ˈkwɒrəl/",
+        "pos": "n./v.",
+        "cn": "争吵；口角",
+        "ex": "They quarreled over money."
+      },
+      {
+        "w": "exaggerate",
+        "ph": "/ɪɡˈzædʒəreɪt/",
+        "pos": "v.",
+        "cn": "夸大；夸张",
+        "ex": "He tends to exaggerate his troubles."
+      }
+    ],
+    "quiz": {
+      "q": "If you do not know a word, you can ______ it in a dictionary.",
+      "o": [
+        "look up",
+        "look after",
+        "look for",
+        "look out"
+      ],
+      "a": 0,
+      "why": "look up a word in a dictionary 在词典中查词。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "阅读",
+      "text": "阅读定位：先读题干圈关键词，回原文找同义替换；主旨题看首尾段与转折词后。"
+    },
+    "listening": {
+      "title": "长对话 16 · 报班",
+      "q": "Why does the woman take the course?",
+      "o": [
+        "To find a job",
+        "To pass an exam",
+        "To make friends",
+        "To travel abroad"
+      ],
+      "a": 3,
+      "script": "Why do you take the English course? I plan to travel abroad next year, so I need to speak better."
+    },
+    "sentence": {
+      "en": "Do not bother him while he is working.",
+      "word": "bother",
+      "cn": "打扰；费心"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

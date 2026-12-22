@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-23",
+  "publishAt": "2026-12-23T00:10:00+08:00",
+  "day": 206,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-23 · 今日词包 Day 206",
+    "words": [
+      {
+        "w": "gulf",
+        "ph": "/ɡʌlf/",
+        "pos": "n.",
+        "cn": "海湾；鸿沟",
+        "ex": "The gulf separates the two nations."
+      },
+      {
+        "w": "gratitude",
+        "ph": "/ˈɡrætɪtjuːd/",
+        "pos": "n.",
+        "cn": "感激；感谢",
+        "ex": "She expressed her gratitude in a letter."
+      },
+      {
+        "w": "industrial",
+        "ph": "/ɪnˈdʌstriəl/",
+        "pos": "adj.",
+        "cn": "工业的；产业的",
+        "ex": "The city has an industrial base."
+      },
+      {
+        "w": "framework",
+        "ph": "/ˈfreɪmwɜːk/",
+        "pos": "n.",
+        "cn": "框架；结构",
+        "ex": "We need a legal framework."
+      },
+      {
+        "w": "coach",
+        "ph": "/kəʊtʃ/",
+        "pos": "n./v.",
+        "cn": "教练；长途车；指导",
+        "ex": "The coach trained the team well."
+      },
+      {
+        "w": "profile",
+        "ph": "/ˈprəʊfaɪl/",
+        "pos": "n.",
+        "cn": "侧面；简介；形象",
+        "ex": "Read his profile on the site."
+      }
+    ],
+    "quiz": {
+      "q": "The two countries agreed to ______ a new trade agreement.",
+      "o": [
+        "sign",
+        "sing",
+        "sink",
+        "sight"
+      ],
+      "a": 0,
+      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "翻译",
+      "text": "汉译英：先拆主干“主谓宾”，再补修饰；不会的词用解释法绕开（如“月饼”→moon cake）。"
+    },
+    "listening": {
+      "title": "短文 1 · 气候变化",
+      "q": "What is the main topic of the passage?",
+      "o": [
+        "Rising sea levels",
+        "Recycling at home",
+        "Saving endangered animals",
+        "Building green cities"
+      ],
+      "a": 0,
+      "script": "Many scientists warn that the earth is getting warmer. As ice in the polar areas melts, sea levels rise and some small islands may disappear. To slow this, people should use clean energy and cut carbon emissions."
+    },
+    "sentence": {
+      "en": "She expressed her gratitude in a letter.",
+      "word": "gratitude",
+      "cn": "感激；感谢"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

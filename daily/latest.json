@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-22",
-  "publishAt": "2026-12-22T00:10:00+08:00",
-  "day": 205,
+  "date": "2026-12-23",
+  "publishAt": "2026-12-23T00:10:00+08:00",
+  "day": 206,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-22 · 今日词包 Day 205",
+    "headline": "2026-12-23 · 今日词包 Day 206",
     "words": [
       {
-        "w": "bother",
-        "ph": "/ˈbɒðə/",
-        "pos": "v.",
-        "cn": "打扰；费心",
-        "ex": "Do not bother him while he is working."
+        "w": "gulf",
+        "ph": "/ɡʌlf/",
+        "pos": "n.",
+        "cn": "海湾；鸿沟",
+        "ex": "The gulf separates the two nations."
       },
       {
-        "w": "exchange",
-        "ph": "/ɪksˈtʃeɪndʒ/",
-        "pos": "n./v.",
-        "cn": "交换；交流",
-        "ex": "We exchanged gifts at the party."
+        "w": "gratitude",
+        "ph": "/ˈɡrætɪtjuːd/",
+        "pos": "n.",
+        "cn": "感激；感谢",
+        "ex": "She expressed her gratitude in a letter."
       },
       {
-        "w": "superficial",
-        "ph": "/ˌsuːpəˈfɪʃl/",
+        "w": "industrial",
+        "ph": "/ɪnˈdʌstriəl/",
         "pos": "adj.",
-        "cn": "表面的；肤浅的",
-        "ex": "His knowledge is superficial."
+        "cn": "工业的；产业的",
+        "ex": "The city has an industrial base."
       },
       {
-        "w": "fruitful",
-        "ph": "/ˈfruːtfl/",
-        "pos": "adj.",
-        "cn": "富有成果的；多产的",
-        "ex": "It was a fruitful discussion."
+        "w": "framework",
+        "ph": "/ˈfreɪmwɜːk/",
+        "pos": "n.",
+        "cn": "框架；结构",
+        "ex": "We need a legal framework."
       },
       {
-        "w": "quarrel",
-        "ph": "/ˈkwɒrəl/",
+        "w": "coach",
+        "ph": "/kəʊtʃ/",
         "pos": "n./v.",
-        "cn": "争吵；口角",
-        "ex": "They quarreled over money."
+        "cn": "教练；长途车；指导",
+        "ex": "The coach trained the team well."
       },
       {
-        "w": "exaggerate",
-        "ph": "/ɪɡˈzædʒəreɪt/",
-        "pos": "v.",
-        "cn": "夸大；夸张",
-        "ex": "He tends to exaggerate his troubles."
+        "w": "profile",
+        "ph": "/ˈprəʊfaɪl/",
+        "pos": "n.",
+        "cn": "侧面；简介；形象",
+        "ex": "Read his profile on the site."
       }
     ],
     "quiz": {
-      "q": "If you do not know a word, you can ______ it in a dictionary.",
+      "q": "The two countries agreed to ______ a new trade agreement.",
       "o": [
-        "look up",
-        "look after",
-        "look for",
-        "look out"
+        "sign",
+        "sing",
+        "sink",
+        "sight"
       ],
       "a": 0,
-      "why": "look up a word in a dictionary 在词典中查词。",
-      "level": "CET-4"
+      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
+      "level": "CET-6"
     },
     "tip": {
-      "tag": "阅读",
-      "text": "阅读定位：先读题干圈关键词，回原文找同义替换；主旨题看首尾段与转折词后。"
+      "tag": "翻译",
+      "text": "汉译英：先拆主干“主谓宾”，再补修饰；不会的词用解释法绕开（如“月饼”→moon cake）。"
     },
     "listening": {
-      "title": "长对话 16 · 报班",
-      "q": "Why does the woman take the course?",
+      "title": "短文 1 · 气候变化",
+      "q": "What is the main topic of the passage?",
       "o": [
-        "To find a job",
-        "To pass an exam",
-        "To make friends",
-        "To travel abroad"
+        "Rising sea levels",
+        "Recycling at home",
+        "Saving endangered animals",
+        "Building green cities"
       ],
-      "a": 3,
-      "script": "Why do you take the English course? I plan to travel abroad next year, so I need to speak better."
+      "a": 0,
+      "script": "Many scientists warn that the earth is getting warmer. As ice in the polar areas melts, sea levels rise and some small islands may disappear. To slow this, people should use clean energy and cut carbon emissions."
     },
     "sentence": {
-      "en": "Do not bother him while he is working.",
-      "word": "bother",
-      "cn": "打扰；费心"
+      "en": "She expressed her gratitude in a letter.",
+      "word": "gratitude",
+      "cn": "感激；感谢"
     }
   },
   "meta": {

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-24",
+  "publishAt": "2026-12-24T00:10:00+08:00",
+  "day": 207,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-24 · 今日词包 Day 207",
+    "words": [
+      {
+        "w": "theory",
+        "ph": "/ˈθɪəri/",
+        "pos": "n.",
+        "cn": "理论；学说",
+        "ex": "His theory was proved wrong."
+      },
+      {
+        "w": "revise",
+        "ph": "/rɪˈvaɪz/",
+        "pos": "v.",
+        "cn": "修订；复习",
+        "ex": "She revised for the exam."
+      },
+      {
+        "w": "degree",
+        "ph": "/dɪˈɡriː/",
+        "pos": "n.",
+        "cn": "程度；学位；度数",
+        "ex": "She got a degree in biology."
+      },
+      {
+        "w": "cultivate",
+        "ph": "/ˈkʌltɪveɪt/",
+        "pos": "v.",
+        "cn": "耕作；培养；陶冶",
+        "ex": "He cultivates a habit of reading."
+      },
+      {
+        "w": "storage",
+        "ph": "/ˈstɔːrɪdʒ/",
+        "pos": "n.",
+        "cn": "贮存；仓库",
+        "ex": "The data is in cold storage."
+      },
+      {
+        "w": "discard",
+        "ph": "/dɪsˈkɑːd/",
+        "pos": "v.",
+        "cn": "丢弃；抛弃",
+        "ex": "Discard the old papers, please."
+      }
+    ],
+    "quiz": {
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
+      "o": [
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
+      ],
+      "a": 0,
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "高频词",
+      "text": "易混词：affect(影响 v.) vs effect(影响/效果 n.)；adopt(采纳) vs adapt(适应)。"
+    },
+    "listening": {
+      "title": "短文 2 · 人工智能",
+      "q": "What can the new tool help users do?",
+      "o": [
+        "Cook meals",
+        "Translate languages",
+        "Drive a car",
+        "Write music"
+      ],
+      "a": 1,
+      "script": "Artificial intelligence is changing our lives. A new tool can translate between dozens of languages in seconds. It helps travelers talk with local people and helps students read foreign books."
+    },
+    "sentence": {
+      "en": "He cultivates a habit of reading.",
+      "word": "cultivate",
+      "cn": "耕作；培养；陶冶"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

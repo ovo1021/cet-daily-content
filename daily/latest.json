@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-23",
-  "publishAt": "2026-12-23T00:10:00+08:00",
-  "day": 206,
+  "date": "2026-12-24",
+  "publishAt": "2026-12-24T00:10:00+08:00",
+  "day": 207,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-23 · 今日词包 Day 206",
+    "headline": "2026-12-24 · 今日词包 Day 207",
     "words": [
       {
-        "w": "gulf",
-        "ph": "/ɡʌlf/",
+        "w": "theory",
+        "ph": "/ˈθɪəri/",
         "pos": "n.",
-        "cn": "海湾；鸿沟",
-        "ex": "The gulf separates the two nations."
+        "cn": "理论；学说",
+        "ex": "His theory was proved wrong."
       },
       {
-        "w": "gratitude",
-        "ph": "/ˈɡrætɪtjuːd/",
+        "w": "revise",
+        "ph": "/rɪˈvaɪz/",
+        "pos": "v.",
+        "cn": "修订；复习",
+        "ex": "She revised for the exam."
+      },
+      {
+        "w": "degree",
+        "ph": "/dɪˈɡriː/",
         "pos": "n.",
-        "cn": "感激；感谢",
-        "ex": "She expressed her gratitude in a letter."
+        "cn": "程度；学位；度数",
+        "ex": "She got a degree in biology."
       },
       {
-        "w": "industrial",
-        "ph": "/ɪnˈdʌstriəl/",
-        "pos": "adj.",
-        "cn": "工业的；产业的",
-        "ex": "The city has an industrial base."
+        "w": "cultivate",
+        "ph": "/ˈkʌltɪveɪt/",
+        "pos": "v.",
+        "cn": "耕作；培养；陶冶",
+        "ex": "He cultivates a habit of reading."
       },
       {
-        "w": "framework",
-        "ph": "/ˈfreɪmwɜːk/",
+        "w": "storage",
+        "ph": "/ˈstɔːrɪdʒ/",
         "pos": "n.",
-        "cn": "框架；结构",
-        "ex": "We need a legal framework."
+        "cn": "贮存；仓库",
+        "ex": "The data is in cold storage."
       },
       {
-        "w": "coach",
-        "ph": "/kəʊtʃ/",
-        "pos": "n./v.",
-        "cn": "教练；长途车；指导",
-        "ex": "The coach trained the team well."
-      },
-      {
-        "w": "profile",
-        "ph": "/ˈprəʊfaɪl/",
-        "pos": "n.",
-        "cn": "侧面；简介；形象",
-        "ex": "Read his profile on the site."
+        "w": "discard",
+        "ph": "/dɪsˈkɑːd/",
+        "pos": "v.",
+        "cn": "丢弃；抛弃",
+        "ex": "Discard the old papers, please."
       }
     ],
     "quiz": {
-      "q": "The two countries agreed to ______ a new trade agreement.",
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
       "o": [
-        "sign",
-        "sing",
-        "sink",
-        "sight"
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
       ],
       "a": 0,
-      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
-      "level": "CET-6"
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
     },
     "tip": {
-      "tag": "翻译",
-      "text": "汉译英：先拆主干“主谓宾”，再补修饰；不会的词用解释法绕开（如“月饼”→moon cake）。"
+      "tag": "高频词",
+      "text": "易混词：affect(影响 v.) vs effect(影响/效果 n.)；adopt(采纳) vs adapt(适应)。"
     },
     "listening": {
-      "title": "短文 1 · 气候变化",
-      "q": "What is the main topic of the passage?",
+      "title": "短文 2 · 人工智能",
+      "q": "What can the new tool help users do?",
       "o": [
-        "Rising sea levels",
-        "Recycling at home",
-        "Saving endangered animals",
-        "Building green cities"
+        "Cook meals",
+        "Translate languages",
+        "Drive a car",
+        "Write music"
       ],
-      "a": 0,
-      "script": "Many scientists warn that the earth is getting warmer. As ice in the polar areas melts, sea levels rise and some small islands may disappear. To slow this, people should use clean energy and cut carbon emissions."
+      "a": 1,
+      "script": "Artificial intelligence is changing our lives. A new tool can translate between dozens of languages in seconds. It helps travelers talk with local people and helps students read foreign books."
     },
     "sentence": {
-      "en": "She expressed her gratitude in a letter.",
-      "word": "gratitude",
-      "cn": "感激；感谢"
+      "en": "He cultivates a habit of reading.",
+      "word": "cultivate",
+      "cn": "耕作；培养；陶冶"
     }
   },
   "meta": {

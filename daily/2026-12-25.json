@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-25",
+  "publishAt": "2026-12-25T00:10:00+08:00",
+  "day": 208,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-25 · 今日词包 Day 208",
+    "words": [
+      {
+        "w": "lively",
+        "ph": "/ˈlaɪvli/",
+        "pos": "adj.",
+        "cn": "活泼的；生动的",
+        "ex": "The town is lively at night."
+      },
+      {
+        "w": "congratulate",
+        "ph": "/kənˈɡrætʃuleɪt/",
+        "pos": "v.",
+        "cn": "祝贺",
+        "ex": "I congratulate you on your success."
+      },
+      {
+        "w": "invisible",
+        "ph": "/ɪnˈvɪzəbl/",
+        "pos": "adj.",
+        "cn": "看不见的；无形的",
+        "ex": "The insect is nearly invisible."
+      },
+      {
+        "w": "permanent",
+        "ph": "/ˈpɜːmənənt/",
+        "pos": "adj.",
+        "cn": "永久的；固定的",
+        "ex": "He found a permanent job."
+      },
+      {
+        "w": "restless",
+        "ph": "/ˈrestləs/",
+        "pos": "adj.",
+        "cn": "不安的；静不下来的",
+        "ex": "The child was restless in bed."
+      },
+      {
+        "w": "program",
+        "ph": "/ˈprəʊɡræm/",
+        "pos": "n./v.",
+        "cn": "程序；计划；编程",
+        "ex": "He wrote a computer program."
+      }
+    ],
+    "quiz": {
+      "q": "The results of the experiment will be ______ in the next issue of the journal.",
+      "o": [
+        "published",
+        "polished",
+        "punished",
+        "purchased"
+      ],
+      "a": 0,
+      "why": "publish 发表；polish 打磨；punish 惩罚；purchase 购买。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "高频词",
+      "text": "易混词：beside(在旁) vs besides(此外)；desert(沙漠/抛弃) vs dessert(甜点)。"
+    },
+    "listening": {
+      "title": "短文 3 · 阅读习惯",
+      "q": "What does the speaker suggest students do?",
+      "o": [
+        "Read faster",
+        "Read every day",
+        "Read only textbooks",
+        "Read on screens"
+      ],
+      "a": 1,
+      "script": "Good readers read a little every day. You do not need to finish a thick book at once. Even ten pages a day builds knowledge and improves your writing over time."
+    },
+    "sentence": {
+      "en": "I congratulate you on your success.",
+      "word": "congratulate",
+      "cn": "祝贺"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

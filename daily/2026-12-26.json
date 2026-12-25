@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-26",
+  "publishAt": "2026-12-26T00:10:00+08:00",
+  "day": 209,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-26 · 今日词包 Day 209",
+    "words": [
+      {
+        "w": "vote",
+        "ph": "/vəʊt/",
+        "pos": "n./v.",
+        "cn": "投票；选举",
+        "ex": "He voted for the reform."
+      },
+      {
+        "w": "urgent",
+        "ph": "/ˈɜːdʒənt/",
+        "pos": "adj.",
+        "cn": "紧急的；急迫的",
+        "ex": "This is an urgent matter."
+      },
+      {
+        "w": "analyze",
+        "ph": "/ˈænəlaɪz/",
+        "pos": "v.",
+        "cn": "分析；解析",
+        "ex": "We should analyze the cause of failure."
+      },
+      {
+        "w": "gradual",
+        "ph": "/ˈɡrædʒuəl/",
+        "pos": "adj.",
+        "cn": "逐渐的；平缓的",
+        "ex": "There was a gradual rise in temperature."
+      },
+      {
+        "w": "weary",
+        "ph": "/ˈwɪəri/",
+        "pos": "adj.",
+        "cn": "疲倦的；厌烦的",
+        "ex": "He was weary after the trip."
+      },
+      {
+        "w": "quantity",
+        "ph": "/ˈkwɒntəti/",
+        "pos": "n.",
+        "cn": "数量；大量",
+        "ex": "A small quantity is enough."
+      }
+    ],
+    "quiz": {
+      "q": "More and more people realize the ______ of protecting the environment.",
+      "o": [
+        "importance",
+        "improvement",
+        "imagination",
+        "invitation"
+      ],
+      "a": 0,
+      "why": "the importance of… 意为“……的重要性”。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "技巧",
+      "text": "艾宾浩斯复习：学完 1、2、4、7、15、30 天后各复习一次，记忆留存率最高。"
+    },
+    "listening": {
+      "title": "短文 4 · 传统节日",
+      "q": "What is special about the festival?",
+      "o": [
+        "It lasts one day",
+        "Families gather and eat together",
+        "People wear new clothes",
+        "It is only for children"
+      ],
+      "a": 1,
+      "script": "The Spring Festival is the most important holiday in China. Families travel home and share a big dinner on New Year's Eve. They also watch TV and set off fireworks to welcome the new year."
+    },
+    "sentence": {
+      "en": "There was a gradual rise in temperature.",
+      "word": "gradual",
+      "cn": "逐渐的；平缓的"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

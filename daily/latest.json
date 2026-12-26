@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-26",
-  "publishAt": "2026-12-26T00:10:00+08:00",
-  "day": 209,
+  "date": "2026-12-27",
+  "publishAt": "2026-12-27T00:10:00+08:00",
+  "day": 210,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-26 · 今日词包 Day 209",
+    "headline": "2026-12-27 · 今日词包 Day 210",
     "words": [
       {
-        "w": "vote",
-        "ph": "/vəʊt/",
-        "pos": "n./v.",
-        "cn": "投票；选举",
-        "ex": "He voted for the reform."
+        "w": "release",
+        "ph": "/rɪˈliːs/",
+        "pos": "v./n.",
+        "cn": "释放；发布；放行",
+        "ex": "The film was released last month."
       },
       {
-        "w": "urgent",
-        "ph": "/ˈɜːdʒənt/",
-        "pos": "adj.",
-        "cn": "紧急的；急迫的",
-        "ex": "This is an urgent matter."
-      },
-      {
-        "w": "analyze",
-        "ph": "/ˈænəlaɪz/",
-        "pos": "v.",
-        "cn": "分析；解析",
-        "ex": "We should analyze the cause of failure."
-      },
-      {
-        "w": "gradual",
-        "ph": "/ˈɡrædʒuəl/",
-        "pos": "adj.",
-        "cn": "逐渐的；平缓的",
-        "ex": "There was a gradual rise in temperature."
-      },
-      {
-        "w": "weary",
-        "ph": "/ˈwɪəri/",
-        "pos": "adj.",
-        "cn": "疲倦的；厌烦的",
-        "ex": "He was weary after the trip."
-      },
-      {
-        "w": "quantity",
-        "ph": "/ˈkwɒntəti/",
+        "w": "intellect",
+        "ph": "/ˈɪntəlekt/",
         "pos": "n.",
-        "cn": "数量；大量",
-        "ex": "A small quantity is enough."
+        "cn": "智力；才智",
+        "ex": "She is a woman of great intellect."
+      },
+      {
+        "w": "tragedy",
+        "ph": "/ˈtrædʒədi/",
+        "pos": "n.",
+        "cn": "悲剧；惨案",
+        "ex": "The accident was a tragedy."
+      },
+      {
+        "w": "striking",
+        "ph": "/ˈstraɪkɪŋ/",
+        "pos": "adj.",
+        "cn": "显著的；引人注目的",
+        "ex": "There is a striking contrast."
+      },
+      {
+        "w": "besides",
+        "ph": "/bɪˈsaɪdz/",
+        "pos": "prep./adv.",
+        "cn": "除…之外；而且",
+        "ex": "Besides English, he speaks French."
+      },
+      {
+        "w": "inevitable",
+        "ph": "/ɪnˈevɪtəbl/",
+        "pos": "adj.",
+        "cn": "不可避免的",
+        "ex": "Change is inevitable in life."
       }
     ],
     "quiz": {
-      "q": "More and more people realize the ______ of protecting the environment.",
+      "q": "It is difficult to ______ the exact cause of the accident.",
       "o": [
-        "importance",
-        "improvement",
-        "imagination",
-        "invitation"
+        "determine",
+        "decline",
+        "decorate",
+        "decrease"
       ],
       "a": 0,
-      "why": "the importance of… 意为“……的重要性”。",
-      "level": "CET-4"
+      "why": "determine 确定；decline 下降/婉拒；decorate 装饰。",
+      "level": "CET-6"
     },
     "tip": {
       "tag": "技巧",
-      "text": "艾宾浩斯复习：学完 1、2、4、7、15、30 天后各复习一次，记忆留存率最高。"
+      "text": "背词不孤立：把单词放进例句和搭配里记（如 take measures to do 采取措施）。"
     },
     "listening": {
-      "title": "短文 4 · 传统节日",
-      "q": "What is special about the festival?",
+      "title": "短文 5 · 睡眠健康",
+      "q": "What does the speaker say about sleep?",
       "o": [
-        "It lasts one day",
-        "Families gather and eat together",
-        "People wear new clothes",
-        "It is only for children"
+        "Six hours is enough",
+        "Sleep helps memory",
+        "Coffee improves sleep",
+        "Late sleep is fine"
       ],
       "a": 1,
-      "script": "The Spring Festival is the most important holiday in China. Families travel home and share a big dinner on New Year's Eve. They also watch TV and set off fireworks to welcome the new year."
+      "script": "Students often stay up late, but sleep is vital. While we sleep, the brain sorts what we learned during the day. Enough sleep helps memory and keeps us focused in class."
     },
     "sentence": {
-      "en": "There was a gradual rise in temperature.",
-      "word": "gradual",
-      "cn": "逐渐的；平缓的"
+      "en": "She is a woman of great intellect.",
+      "word": "intellect",
+      "cn": "智力；才智"
     }
   },
   "meta": {

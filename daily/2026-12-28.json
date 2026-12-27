@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "publishAt": "2026-12-28T00:10:00+08:00",
+  "day": 211,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-28 · 今日词包 Day 211",
+    "words": [
+      {
+        "w": "breed",
+        "ph": "/briːd/",
+        "pos": "v./n.",
+        "cn": "繁殖；饲养；品种",
+        "ex": "Farmers breed chickens for eggs."
+      },
+      {
+        "w": "discount",
+        "ph": "/ˈdɪskaʊnt/",
+        "pos": "n./v.",
+        "cn": "折扣；低估",
+        "ex": "They offered a 20 percent discount."
+      },
+      {
+        "w": "strip",
+        "ph": "/strɪp/",
+        "pos": "v./n.",
+        "cn": "剥去；条",
+        "ex": "He stripped the old paint."
+      },
+      {
+        "w": "mount",
+        "ph": "/maʊnt/",
+        "pos": "v./n.",
+        "cn": "登上； mounting；支架",
+        "ex": "The death toll mounted daily."
+      },
+      {
+        "w": "unilateral",
+        "ph": "/ˌjuːnɪˈlætrəl/",
+        "pos": "adj.",
+        "cn": "单方面的",
+        "ex": "They took a unilateral step."
+      },
+      {
+        "w": "pledge",
+        "ph": "/pledʒ/",
+        "pos": "n./v.",
+        "cn": "誓言；保证",
+        "ex": "He pledged to help the poor."
+      }
+    ],
+    "quiz": {
+      "q": "Many students find it hard to ______ new words in their minds.",
+      "o": [
+        "remember",
+        "remind",
+        "remain",
+        "remove"
+      ],
+      "a": 0,
+      "why": "remember 记住；remind 提醒；remain 保持；remove 移除。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "应试",
+      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+    },
+    "listening": {
+      "title": "短文 6 · 理性消费",
+      "q": "What advice does the speaker give?",
+      "o": [
+        "Buy the cheapest thing",
+        "Make a shopping list",
+        "Shop every weekend",
+        "Use credit cards often"
+      ],
+      "a": 1,
+      "script": "Smart shopping saves money. Before you go to the mall, make a list of what you really need. This stops you from buying things on impulse and wasting your pocket money."
+    },
+    "sentence": {
+      "en": "They offered a 20 percent discount.",
+      "word": "discount",
+      "cn": "折扣；低估"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

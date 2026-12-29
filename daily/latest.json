@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-28",
-  "publishAt": "2026-12-28T00:10:00+08:00",
-  "day": 211,
+  "date": "2026-12-29",
+  "publishAt": "2026-12-29T00:10:00+08:00",
+  "day": 212,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-28 · 今日词包 Day 211",
+    "headline": "2026-12-29 · 今日词包 Day 212",
     "words": [
       {
-        "w": "breed",
-        "ph": "/briːd/",
-        "pos": "v./n.",
-        "cn": "繁殖；饲养；品种",
-        "ex": "Farmers breed chickens for eggs."
+        "w": "ingredient",
+        "ph": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "cn": "成分；要素",
+        "ex": "Flour is an ingredient of bread."
       },
       {
-        "w": "discount",
-        "ph": "/ˈdɪskaʊnt/",
+        "w": "surface",
+        "ph": "/ˈsɜːfɪs/",
         "pos": "n./v.",
-        "cn": "折扣；低估",
-        "ex": "They offered a 20 percent discount."
+        "cn": "表面；浮出",
+        "ex": "The submarine surfaced at dawn."
       },
       {
-        "w": "strip",
-        "ph": "/strɪp/",
-        "pos": "v./n.",
-        "cn": "剥去；条",
-        "ex": "He stripped the old paint."
+        "w": "limit",
+        "ph": "/ˈlɪmɪt/",
+        "pos": "n./v.",
+        "cn": "限制；界限",
+        "ex": "There is a limit to patience."
       },
       {
-        "w": "mount",
-        "ph": "/maʊnt/",
-        "pos": "v./n.",
-        "cn": "登上； mounting；支架",
-        "ex": "The death toll mounted daily."
+        "w": "responsibility",
+        "ph": "/rɪˌspɒnsəˈbɪləti/",
+        "pos": "n.",
+        "cn": "责任；职责",
+        "ex": "He took responsibility for the error."
       },
       {
-        "w": "unilateral",
-        "ph": "/ˌjuːnɪˈlætrəl/",
+        "w": "prepare",
+        "ph": "/prɪˈpeə/",
+        "pos": "v.",
+        "cn": "准备；预备",
+        "ex": "We prepared for the exam."
+      },
+      {
+        "w": "effective",
+        "ph": "/ɪˈfektɪv/",
         "pos": "adj.",
-        "cn": "单方面的",
-        "ex": "They took a unilateral step."
-      },
-      {
-        "w": "pledge",
-        "ph": "/pledʒ/",
-        "pos": "n./v.",
-        "cn": "誓言；保证",
-        "ex": "He pledged to help the poor."
+        "cn": "有效的；实际的",
+        "ex": "This is an effective way to learn."
       }
     ],
     "quiz": {
-      "q": "Many students find it hard to ______ new words in their minds.",
+      "q": "Children should be encouraged to think ______ instead of following others blindly.",
       "o": [
-        "remember",
-        "remind",
-        "remain",
-        "remove"
+        "independently",
+        "impatiently",
+        "impossibly",
+        "increasingly"
       ],
       "a": 0,
-      "why": "remember 记住；remind 提醒；remain 保持；remove 移除。",
-      "level": "CET-4"
+      "why": "think independently 独立思考。",
+      "level": "CET-6"
     },
     "tip": {
-      "tag": "应试",
-      "text": "四六级满分 710，425 分通过；写作与翻译各占 106.5，听力与阅读各占 248.5。"
+      "tag": "词根",
+      "text": "-able / -ible 表“可…的”：available 可获得的、reasonable 合理的、flexible 灵活的。"
     },
     "listening": {
-      "title": "短文 6 · 理性消费",
-      "q": "What advice does the speaker give?",
+      "title": "短文 7 · 印刷术",
+      "q": "What did the invention change?",
       "o": [
-        "Buy the cheapest thing",
-        "Make a shopping list",
-        "Shop every weekend",
-        "Use credit cards often"
+        "Farming",
+        "The spread of books",
+        "Sea travel",
+        "Painting"
       ],
       "a": 1,
-      "script": "Smart shopping saves money. Before you go to the mall, make a list of what you really need. This stops you from buying things on impulse and wasting your pocket money."
+      "script": "Centuries ago, books were copied by hand, so they were rare and costly. After printing was invented, books could be made quickly and cheaply. Knowledge then spread to more common people."
     },
     "sentence": {
-      "en": "They offered a 20 percent discount.",
-      "word": "discount",
-      "cn": "折扣；低估"
+      "en": "He took responsibility for the error.",
+      "word": "responsibility",
+      "cn": "责任；职责"
     }
   },
   "meta": {

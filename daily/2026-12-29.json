@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-29",
+  "publishAt": "2026-12-29T00:10:00+08:00",
+  "day": 212,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2026-12-29 · 今日词包 Day 212",
+    "words": [
+      {
+        "w": "ingredient",
+        "ph": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "cn": "成分；要素",
+        "ex": "Flour is an ingredient of bread."
+      },
+      {
+        "w": "surface",
+        "ph": "/ˈsɜːfɪs/",
+        "pos": "n./v.",
+        "cn": "表面；浮出",
+        "ex": "The submarine surfaced at dawn."
+      },
+      {
+        "w": "limit",
+        "ph": "/ˈlɪmɪt/",
+        "pos": "n./v.",
+        "cn": "限制；界限",
+        "ex": "There is a limit to patience."
+      },
+      {
+        "w": "responsibility",
+        "ph": "/rɪˌspɒnsəˈbɪləti/",
+        "pos": "n.",
+        "cn": "责任；职责",
+        "ex": "He took responsibility for the error."
+      },
+      {
+        "w": "prepare",
+        "ph": "/prɪˈpeə/",
+        "pos": "v.",
+        "cn": "准备；预备",
+        "ex": "We prepared for the exam."
+      },
+      {
+        "w": "effective",
+        "ph": "/ɪˈfektɪv/",
+        "pos": "adj.",
+        "cn": "有效的；实际的",
+        "ex": "This is an effective way to learn."
+      }
+    ],
+    "quiz": {
+      "q": "Children should be encouraged to think ______ instead of following others blindly.",
+      "o": [
+        "independently",
+        "impatiently",
+        "impossibly",
+        "increasingly"
+      ],
+      "a": 0,
+      "why": "think independently 独立思考。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "词根",
+      "text": "-able / -ible 表“可…的”：available 可获得的、reasonable 合理的、flexible 灵活的。"
+    },
+    "listening": {
+      "title": "短文 7 · 印刷术",
+      "q": "What did the invention change?",
+      "o": [
+        "Farming",
+        "The spread of books",
+        "Sea travel",
+        "Painting"
+      ],
+      "a": 1,
+      "script": "Centuries ago, books were copied by hand, so they were rare and costly. After printing was invented, books could be made quickly and cheaply. Knowledge then spread to more common people."
+    },
+    "sentence": {
+      "en": "He took responsibility for the error.",
+      "word": "responsibility",
+      "cn": "责任；职责"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

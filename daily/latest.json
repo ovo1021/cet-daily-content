@@ -1,86 +1,86 @@
 {
-  "date": "2026-12-31",
-  "publishAt": "2026-12-31T00:10:00+08:00",
-  "day": 214,
+  "date": "2027-01-01",
+  "publishAt": "2027-01-01T00:10:00+08:00",
+  "day": 215,
   "type": "daily-feed",
   "feed": {
-    "headline": "2026-12-31 · 今日词包 Day 214",
+    "headline": "2027-01-01 · 今日词包 Day 215",
     "words": [
       {
-        "w": "finite",
-        "ph": "/ˈfaɪnaɪt/",
-        "pos": "adj.",
-        "cn": "有限的；限定的",
-        "ex": "Oil is a finite resource."
+        "w": "gravity",
+        "ph": "/ˈɡrævəti/",
+        "pos": "n.",
+        "cn": "重力；严重性",
+        "ex": "Gravity pulls objects to earth."
       },
       {
-        "w": "inquire",
-        "ph": "/ɪnˈkwaɪə/",
+        "w": "frozen",
+        "ph": "/ˈfrəʊzn/",
+        "pos": "adj.",
+        "cn": "冻结的；冰冻的",
+        "ex": "The lake was frozen solid."
+      },
+      {
+        "w": "mutual",
+        "ph": "/ˈmjuːtʃuəl/",
+        "pos": "adj.",
+        "cn": "相互的；共同的",
+        "ex": "They have mutual respect."
+      },
+      {
+        "w": "supreme",
+        "ph": "/suːˈpriːm/",
+        "pos": "adj.",
+        "cn": "最高的；至上的",
+        "ex": "The supreme court made the ruling."
+      },
+      {
+        "w": "bore",
+        "ph": "/bɔː/",
         "pos": "v.",
-        "cn": "询问；调查",
-        "ex": "I inquired about the price."
+        "cn": "使厌烦；钻孔",
+        "ex": "The long speech bored the audience."
       },
       {
-        "w": "expose",
-        "ph": "/ɪkˈspəʊz/",
-        "pos": "v.",
-        "cn": "暴露；揭露",
-        "ex": "The report exposed a scandal."
-      },
-      {
-        "w": "competent",
-        "ph": "/ˈkɒmpɪtənt/",
-        "pos": "adj.",
-        "cn": "能干的；胜任的",
-        "ex": "She is competent for the new role."
-      },
-      {
-        "w": "consistent",
-        "ph": "/kənˈsɪstənt/",
-        "pos": "adj.",
-        "cn": "一致的；始终如一的",
-        "ex": "His story is consistent with the facts."
-      },
-      {
-        "w": "unilateral",
-        "ph": "/ˌjuːnɪˈlætrəl/",
-        "pos": "adj.",
-        "cn": "单方面的",
-        "ex": "They took a unilateral step."
+        "w": "innovation",
+        "ph": "/ˌɪnəˈveɪʃn/",
+        "pos": "n.",
+        "cn": "创新；革新",
+        "ex": "Innovation drives the business."
       }
     ],
     "quiz": {
-      "q": "After months of consideration, she made a ______ decision to study abroad next year.",
+      "q": "If you do not know a word, you can ______ it in a dictionary.",
       "o": [
-        "final",
-        "financial",
-        "former",
-        "familiar"
+        "look up",
+        "look after",
+        "look for",
+        "look out"
       ],
       "a": 0,
-      "why": "make a final decision 做最终决定。",
-      "level": "CET-6"
+      "why": "look up a word in a dictionary 在词典中查词。",
+      "level": "CET-4"
     },
     "tip": {
       "tag": "语法",
-      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
     },
     "listening": {
-      "title": "短对话 8 · 爱好",
-      "q": "What is the woman's hobby?",
+      "title": "短文 6 · 理性消费",
+      "q": "What advice does the speaker give?",
       "o": [
-        "Collecting stamps",
-        "Playing chess",
-        "Taking photos",
-        "Cooking"
+        "Buy the cheapest thing",
+        "Make a shopping list",
+        "Shop every weekend",
+        "Use credit cards often"
       ],
-      "a": 0,
-      "script": "What do you like to do in your spare time? I enjoy collecting stamps."
+      "a": 1,
+      "script": "Smart shopping saves money. Before you go to the mall, make a list of what you really need. This stops you from buying things on impulse and wasting your pocket money."
     },
     "sentence": {
-      "en": "His story is consistent with the facts.",
-      "word": "consistent",
-      "cn": "一致的；始终如一的"
+      "en": "The long speech bored the audience.",
+      "word": "bore",
+      "cn": "使厌烦；钻孔"
     }
   },
   "meta": {

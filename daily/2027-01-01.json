@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-01",
+  "publishAt": "2027-01-01T00:10:00+08:00",
+  "day": 215,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2027-01-01 · 今日词包 Day 215",
+    "words": [
+      {
+        "w": "gravity",
+        "ph": "/ˈɡrævəti/",
+        "pos": "n.",
+        "cn": "重力；严重性",
+        "ex": "Gravity pulls objects to earth."
+      },
+      {
+        "w": "frozen",
+        "ph": "/ˈfrəʊzn/",
+        "pos": "adj.",
+        "cn": "冻结的；冰冻的",
+        "ex": "The lake was frozen solid."
+      },
+      {
+        "w": "mutual",
+        "ph": "/ˈmjuːtʃuəl/",
+        "pos": "adj.",
+        "cn": "相互的；共同的",
+        "ex": "They have mutual respect."
+      },
+      {
+        "w": "supreme",
+        "ph": "/suːˈpriːm/",
+        "pos": "adj.",
+        "cn": "最高的；至上的",
+        "ex": "The supreme court made the ruling."
+      },
+      {
+        "w": "bore",
+        "ph": "/bɔː/",
+        "pos": "v.",
+        "cn": "使厌烦；钻孔",
+        "ex": "The long speech bored the audience."
+      },
+      {
+        "w": "innovation",
+        "ph": "/ˌɪnəˈveɪʃn/",
+        "pos": "n.",
+        "cn": "创新；革新",
+        "ex": "Innovation drives the business."
+      }
+    ],
+    "quiz": {
+      "q": "If you do not know a word, you can ______ it in a dictionary.",
+      "o": [
+        "look up",
+        "look after",
+        "look for",
+        "look out"
+      ],
+      "a": 0,
+      "why": "look up a word in a dictionary 在词典中查词。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "定语从句：先行词指人用 who/whom，指物用 which，表所属用 whose；关系副词 where/when 表地点与时间。"
+    },
+    "listening": {
+      "title": "短文 6 · 理性消费",
+      "q": "What advice does the speaker give?",
+      "o": [
+        "Buy the cheapest thing",
+        "Make a shopping list",
+        "Shop every weekend",
+        "Use credit cards often"
+      ],
+      "a": 1,
+      "script": "Smart shopping saves money. Before you go to the mall, make a list of what you really need. This stops you from buying things on impulse and wasting your pocket money."
+    },
+    "sentence": {
+      "en": "The long speech bored the audience.",
+      "word": "bore",
+      "cn": "使厌烦；钻孔"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-02",
+  "publishAt": "2027-01-02T00:10:00+08:00",
+  "day": 216,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2027-01-02 · 今日词包 Day 216",
+    "words": [
+      {
+        "w": "confer",
+        "ph": "/kənˈfɜː/",
+        "pos": "v.",
+        "cn": "授予；协商",
+        "ex": "The school conferred an honor on her."
+      },
+      {
+        "w": "measure",
+        "ph": "/ˈmeʒə/",
+        "pos": "n./v.",
+        "cn": "测量；措施",
+        "ex": "We took measures to save energy."
+      },
+      {
+        "w": "sufficient",
+        "ph": "/səˈfɪʃnt/",
+        "pos": "adj.",
+        "cn": "足够的；充分的",
+        "ex": "We have sufficient food."
+      },
+      {
+        "w": "costly",
+        "ph": "/ˈkɒstli/",
+        "pos": "adj.",
+        "cn": "昂贵的；代价高的",
+        "ex": "The mistake was costly for the firm."
+      },
+      {
+        "w": "ally",
+        "ph": "/ˈælaɪ/",
+        "pos": "n.",
+        "cn": "盟友；同盟",
+        "ex": "The two countries became close allies."
+      },
+      {
+        "w": "juice",
+        "ph": "/dʒuːs/",
+        "pos": "n.",
+        "cn": "汁；果汁",
+        "ex": "I drank a glass of orange juice."
+      }
+    ],
+    "quiz": {
+      "q": "The two countries agreed to ______ a new trade agreement.",
+      "o": [
+        "sign",
+        "sing",
+        "sink",
+        "sight"
+      ],
+      "a": 0,
+      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
+      "level": "CET-6"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "虚拟语气（与现在相反）：If I were you, I would study harder. be 动词一律用 were。"
+    },
+    "listening": {
+      "title": "短文 7 · 印刷术",
+      "q": "What did the invention change?",
+      "o": [
+        "Farming",
+        "The spread of books",
+        "Sea travel",
+        "Painting"
+      ],
+      "a": 1,
+      "script": "Centuries ago, books were copied by hand, so they were rare and costly. After printing was invented, books could be made quickly and cheaply. Knowledge then spread to more common people."
+    },
+    "sentence": {
+      "en": "The two countries became close allies.",
+      "word": "ally",
+      "cn": "盟友；同盟"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

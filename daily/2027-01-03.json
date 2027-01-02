@@ -1,0 +1,92 @@
+{
+  "date": "2027-01-03",
+  "publishAt": "2027-01-03T00:10:00+08:00",
+  "day": 217,
+  "type": "daily-feed",
+  "feed": {
+    "headline": "2027-01-03 · 今日词包 Day 217",
+    "words": [
+      {
+        "w": "contend",
+        "ph": "/kənˈtend/",
+        "pos": "v.",
+        "cn": "竞争；主张；搏斗",
+        "ex": "He contended that the plan was unfair."
+      },
+      {
+        "w": "outcome",
+        "ph": "/ˈaʊtkʌm/",
+        "pos": "n.",
+        "cn": "结果；后果",
+        "ex": "The outcome was unexpected."
+      },
+      {
+        "w": "delay",
+        "ph": "/dɪˈleɪ/",
+        "pos": "n./v.",
+        "cn": "推迟；延误",
+        "ex": "The train was delayed by snow."
+      },
+      {
+        "w": "surplus",
+        "ph": "/ˈsɜːpləs/",
+        "pos": "n./adj.",
+        "cn": "过剩；盈余",
+        "ex": "The firm has a trade surplus."
+      },
+      {
+        "w": "practice",
+        "ph": "/ˈpræktɪs/",
+        "pos": "n./v.",
+        "cn": "练习；实践；惯例",
+        "ex": "Practice makes perfect."
+      },
+      {
+        "w": "precise",
+        "ph": "/prɪˈsaɪs/",
+        "pos": "adj.",
+        "cn": "精确的；准确的",
+        "ex": "Give me a precise figure."
+      }
+    ],
+    "quiz": {
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
+      "o": [
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
+      ],
+      "a": 0,
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
+    },
+    "tip": {
+      "tag": "语法",
+      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
+    },
+    "listening": {
+      "title": "短文 8 · 职场沟通",
+      "q": "What makes a good team member?",
+      "o": [
+        "Working alone",
+        "Listening to others",
+        "Speaking the most",
+        "Avoiding meetings"
+      ],
+      "a": 1,
+      "script": "In the workplace, good communication matters. A strong team member listens to others and shares ideas clearly. When people respect different views, projects run more smoothly."
+    },
+    "sentence": {
+      "en": "He contended that the plan was unfair.",
+      "word": "contend",
+      "cn": "竞争；主张；搏斗"
+    }
+  },
+  "meta": {
+    "source": "cet-daily-content",
+    "generatedBy": "github-actions / generate-daily.js",
+    "contentVersion": "1.0.0",
+    "wordPoolSize": 1529
+  }
+}

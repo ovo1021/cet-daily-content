@@ -1,86 +1,86 @@
 {
-  "date": "2027-01-02",
-  "publishAt": "2027-01-02T00:10:00+08:00",
-  "day": 216,
+  "date": "2027-01-03",
+  "publishAt": "2027-01-03T00:10:00+08:00",
+  "day": 217,
   "type": "daily-feed",
   "feed": {
-    "headline": "2027-01-02 · 今日词包 Day 216",
+    "headline": "2027-01-03 · 今日词包 Day 217",
     "words": [
       {
-        "w": "confer",
-        "ph": "/kənˈfɜː/",
+        "w": "contend",
+        "ph": "/kənˈtend/",
         "pos": "v.",
-        "cn": "授予；协商",
-        "ex": "The school conferred an honor on her."
+        "cn": "竞争；主张；搏斗",
+        "ex": "He contended that the plan was unfair."
       },
       {
-        "w": "measure",
-        "ph": "/ˈmeʒə/",
+        "w": "outcome",
+        "ph": "/ˈaʊtkʌm/",
+        "pos": "n.",
+        "cn": "结果；后果",
+        "ex": "The outcome was unexpected."
+      },
+      {
+        "w": "delay",
+        "ph": "/dɪˈleɪ/",
         "pos": "n./v.",
-        "cn": "测量；措施",
-        "ex": "We took measures to save energy."
+        "cn": "推迟；延误",
+        "ex": "The train was delayed by snow."
       },
       {
-        "w": "sufficient",
-        "ph": "/səˈfɪʃnt/",
+        "w": "surplus",
+        "ph": "/ˈsɜːpləs/",
+        "pos": "n./adj.",
+        "cn": "过剩；盈余",
+        "ex": "The firm has a trade surplus."
+      },
+      {
+        "w": "practice",
+        "ph": "/ˈpræktɪs/",
+        "pos": "n./v.",
+        "cn": "练习；实践；惯例",
+        "ex": "Practice makes perfect."
+      },
+      {
+        "w": "precise",
+        "ph": "/prɪˈsaɪs/",
         "pos": "adj.",
-        "cn": "足够的；充分的",
-        "ex": "We have sufficient food."
-      },
-      {
-        "w": "costly",
-        "ph": "/ˈkɒstli/",
-        "pos": "adj.",
-        "cn": "昂贵的；代价高的",
-        "ex": "The mistake was costly for the firm."
-      },
-      {
-        "w": "ally",
-        "ph": "/ˈælaɪ/",
-        "pos": "n.",
-        "cn": "盟友；同盟",
-        "ex": "The two countries became close allies."
-      },
-      {
-        "w": "juice",
-        "ph": "/dʒuːs/",
-        "pos": "n.",
-        "cn": "汁；果汁",
-        "ex": "I drank a glass of orange juice."
+        "cn": "精确的；准确的",
+        "ex": "Give me a precise figure."
       }
     ],
     "quiz": {
-      "q": "The two countries agreed to ______ a new trade agreement.",
+      "q": "Spring in the south is warm and ______, which makes people feel good.",
       "o": [
-        "sign",
-        "sing",
-        "sink",
-        "sight"
+        "comfortable",
+        "common",
+        "confident",
+        "complete"
       ],
       "a": 0,
-      "why": "sign an agreement 签署协议；sight 视力/景象（名词）。",
-      "level": "CET-6"
+      "why": "comfortable 舒适的；common 普通的；confident 自信的。",
+      "level": "CET-4"
     },
     "tip": {
       "tag": "语法",
-      "text": "虚拟语气（与现在相反）：If I were you, I would study harder. be 动词一律用 were。"
+      "text": "非谓语：enjoy/finish/avoid/mind 后接 doing；decide/want/hope/plan 后接 to do。"
     },
     "listening": {
-      "title": "短文 7 · 印刷术",
-      "q": "What did the invention change?",
+      "title": "短文 8 · 职场沟通",
+      "q": "What makes a good team member?",
       "o": [
-        "Farming",
-        "The spread of books",
-        "Sea travel",
-        "Painting"
+        "Working alone",
+        "Listening to others",
+        "Speaking the most",
+        "Avoiding meetings"
       ],
       "a": 1,
-      "script": "Centuries ago, books were copied by hand, so they were rare and costly. After printing was invented, books could be made quickly and cheaply. Knowledge then spread to more common people."
+      "script": "In the workplace, good communication matters. A strong team member listens to others and shares ideas clearly. When people respect different views, projects run more smoothly."
     },
     "sentence": {
-      "en": "The two countries became close allies.",
-      "word": "ally",
-      "cn": "盟友；同盟"
+      "en": "He contended that the plan was unfair.",
+      "word": "contend",
+      "cn": "竞争；主张；搏斗"
     }
   },
   "meta": {
